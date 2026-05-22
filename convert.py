@@ -12,6 +12,13 @@ CITIES = [
 ]
 
 
+def cell_text(value) -> str:
+    """將 Excel 儲存格內容轉成乾淨字串，避免數字欄位變成 100.0。"""
+    if isinstance(value, float) and value.is_integer():
+        return str(int(value))
+    return str(value).strip()
+
+
 def split_city_district(full_name: str) -> tuple[str, str]:
     """從合併名稱中拆分縣市與鄉鎮區。"""
     for city in CITIES:
@@ -24,29 +31,49 @@ def split_city_district(full_name: str) -> tuple[str, str]:
     return full_name, full_name
 
 
+def split_english_name(full_name_en: str) -> tuple[str, str]:
+    """從英文合併名稱中拆分鄉鎮區英文與縣市英文。"""
+    if "," not in full_name_en:
+        return full_name_en, ""
+
+    district_en, city_en = full_name_en.rsplit(",", 1)
+    return district_en.strip(), city_en.strip()
+
+
 def convert(xls_path: str = "county_h_10706.xls", json_path: str = "tw-zipcode.json"):
     wb = xlrd.open_workbook(xls_path)
     sh = wb.sheet_by_index(0)
 
+    if sh.ncols < 3:
+        raise ValueError("XLS 檔案至少需要郵遞區號、中文名稱、英文名稱三欄")
+
     city_map = {}
 
     for row in range(sh.nrows):
-        zip_val = str(sh.cell_value(row, 0)).strip()
-        full_name = str(sh.cell_value(row, 1)).strip()
+        zip_val = cell_text(sh.cell_value(row, 0))
+        full_name = cell_text(sh.cell_value(row, 1))
+        full_name_en = cell_text(sh.cell_value(row, 2))
 
         if not zip_val or not full_name:
             continue
 
         city, district = split_city_district(full_name)
+        district_en, city_en = split_english_name(full_name_en)
 
         if city not in city_map:
-            city_map[city] = []
+            city_map[city] = {"city_en": city_en, "districts": []}
+        elif city_en and not city_map[city]["city_en"]:
+            city_map[city]["city_en"] = city_en
 
-        city_map[city].append({"zip": zip_val, "name": district})
+        city_map[city]["districts"].append({
+            "zip": zip_val,
+            "name": district,
+            "name_en": district_en,
+        })
 
     results = [
-        {"city": city, "districts": districts}
-        for city, districts in city_map.items()
+        {"city": city, "city_en": data["city_en"], "districts": data["districts"]}
+        for city, data in city_map.items()
     ]
 
     with open(json_path, "w", encoding="utf-8") as f:

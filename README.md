@@ -36,9 +36,10 @@ python convert.py county_h_10706.xls -o output.json  # 自訂輸出檔名，預�
 [
   {
     "city": "臺北市",
+    "city_en": "Taipei City",
     "districts": [
-      { "zip": "100", "name": "中正區" },
-      { "zip": "103", "name": "大同區" }
+      { "zip": "100", "name": "中正區", "name_en": "Zhongzheng Dist." },
+      { "zip": "103", "name": "大同區", "name_en": "Datong Dist." }
     ]
   }
 ]

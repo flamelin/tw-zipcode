@@ -1,1595 +1,1988 @@
 [
   {
     "city": "臺北市",
+    "city_en": "Taipei City",
     "districts": [
       {
         "zip": "100",
-        "name": "中正區"
+        "name": "中正區",
+        "name_en": "Zhongzheng Dist."
       },
       {
         "zip": "103",
-        "name": "大同區"
+        "name": "大同區",
+        "name_en": "Datong Dist."
       },
       {
         "zip": "104",
-        "name": "中山區"
+        "name": "中山區",
+        "name_en": "Zhongshan Dist."
       },
       {
         "zip": "105",
-        "name": "松山區"
+        "name": "松山區",
+        "name_en": "Songshan Dist."
       },
       {
         "zip": "106",
-        "name": "大安區"
+        "name": "大安區",
+        "name_en": "Da’an Dist."
       },
       {
         "zip": "108",
-        "name": "萬華區"
+        "name": "萬華區",
+        "name_en": "Wanhua Dist."
       },
       {
         "zip": "110",
-        "name": "信義區"
+        "name": "信義區",
+        "name_en": "Xinyi Dist."
       },
       {
         "zip": "111",
-        "name": "士林區"
+        "name": "士林區",
+        "name_en": "Shilin Dist."
       },
       {
         "zip": "112",
-        "name": "北投區"
+        "name": "北投區",
+        "name_en": "Beitou Dist."
       },
       {
         "zip": "114",
-        "name": "內湖區"
+        "name": "內湖區",
+        "name_en": "Neihu Dist."
       },
       {
         "zip": "115",
-        "name": "南港區"
+        "name": "南港區",
+        "name_en": "Nangang Dist."
       },
       {
         "zip": "116",
-        "name": "文山區"
+        "name": "文山區",
+        "name_en": "Wenshan Dist."
       }
     ]
   },
   {
     "city": "基隆市",
+    "city_en": "Keelung City",
     "districts": [
       {
         "zip": "200",
-        "name": "仁愛區"
+        "name": "仁愛區",
+        "name_en": "Ren’ai Dist."
       },
       {
         "zip": "201",
-        "name": "信義區"
+        "name": "信義區",
+        "name_en": "Xinyi Dist."
       },
       {
         "zip": "202",
-        "name": "中正區"
+        "name": "中正區",
+        "name_en": "Zhongzheng Dist."
       },
       {
         "zip": "203",
-        "name": "中山區"
+        "name": "中山區",
+        "name_en": "Zhongshan Dist."
       },
       {
         "zip": "204",
-        "name": "安樂區"
+        "name": "安樂區",
+        "name_en": "Anle Dist."
       },
       {
         "zip": "205",
-        "name": "暖暖區"
+        "name": "暖暖區",
+        "name_en": "Nuannuan Dist."
       },
       {
         "zip": "206",
-        "name": "七堵區"
+        "name": "七堵區",
+        "name_en": "Qidu Dist."
       }
     ]
   },
   {
     "city": "新北市",
+    "city_en": "New Taipei City",
     "districts": [
       {
         "zip": "207",
-        "name": "萬里區"
+        "name": "萬里區",
+        "name_en": "Wanli Dist."
       },
       {
         "zip": "208",
-        "name": "金山區"
+        "name": "金山區",
+        "name_en": "Jinshan Dist."
       },
       {
         "zip": "220",
-        "name": "板橋區"
+        "name": "板橋區",
+        "name_en": "Banqiao Dist."
       },
       {
         "zip": "221",
-        "name": "汐止區"
+        "name": "汐止區",
+        "name_en": "Xizhi Dist."
       },
       {
         "zip": "222",
-        "name": "深坑區"
+        "name": "深坑區",
+        "name_en": "Shenkeng Dist."
       },
       {
         "zip": "223",
-        "name": "石碇區"
+        "name": "石碇區",
+        "name_en": "Shiding Dist."
       },
       {
         "zip": "224",
-        "name": "瑞芳區"
+        "name": "瑞芳區",
+        "name_en": "Ruifang Dist."
       },
       {
         "zip": "226",
-        "name": "平溪區"
+        "name": "平溪區",
+        "name_en": "Pingxi Dist."
       },
       {
         "zip": "227",
-        "name": "雙溪區"
+        "name": "雙溪區",
+        "name_en": "Shuangxi Dist."
       },
       {
         "zip": "228",
-        "name": "貢寮區"
+        "name": "貢寮區",
+        "name_en": "Gongliao Dist."
       },
       {
         "zip": "231",
-        "name": "新店區"
+        "name": "新店區",
+        "name_en": "Xindian Dist."
       },
       {
         "zip": "232",
-        "name": "坪林區"
+        "name": "坪林區",
+        "name_en": "Pinglin Dist."
       },
       {
         "zip": "233",
-        "name": "烏來區"
+        "name": "烏來區",
+        "name_en": "Wulai Dist."
       },
       {
         "zip": "234",
-        "name": "永和區"
+        "name": "永和區",
+        "name_en": "Yonghe Dist."
       },
       {
         "zip": "235",
-        "name": "中和區"
+        "name": "中和區",
+        "name_en": "Zhonghe Dist."
       },
       {
         "zip": "236",
-        "name": "土城區"
+        "name": "土城區",
+        "name_en": "Tucheng Dist."
       },
       {
         "zip": "237",
-        "name": "三峽區"
+        "name": "三峽區",
+        "name_en": "Sanxia Dist."
       },
       {
         "zip": "238",
-        "name": "樹林區"
+        "name": "樹林區",
+        "name_en": "Shulin Dist."
       },
       {
         "zip": "239",
-        "name": "鶯歌區"
+        "name": "鶯歌區",
+        "name_en": "Yingge Dist."
       },
       {
         "zip": "241",
-        "name": "三重區"
+        "name": "三重區",
+        "name_en": "Sanchong Dist."
       },
       {
         "zip": "242",
-        "name": "新莊區"
+        "name": "新莊區",
+        "name_en": "Xinzhuang Dist."
       },
       {
         "zip": "243",
-        "name": "泰山區"
+        "name": "泰山區",
+        "name_en": "Taishan Dist."
       },
       {
         "zip": "244",
-        "name": "林口區"
+        "name": "林口區",
+        "name_en": "Linkou Dist."
       },
       {
         "zip": "247",
-        "name": "蘆洲區"
+        "name": "蘆洲區",
+        "name_en": "Luzhou Dist."
       },
       {
         "zip": "248",
-        "name": "五股區"
+        "name": "五股區",
+        "name_en": "Wugu Dist."
       },
       {
         "zip": "249",
-        "name": "八里區"
+        "name": "八里區",
+        "name_en": "Bali Dist."
       },
       {
         "zip": "251",
-        "name": "淡水區"
+        "name": "淡水區",
+        "name_en": "Tamsui Dist."
       },
       {
         "zip": "252",
-        "name": "三芝區"
+        "name": "三芝區",
+        "name_en": "Sanzhi Dist."
       },
       {
         "zip": "253",
-        "name": "石門區"
+        "name": "石門區",
+        "name_en": "Shimen Dist."
       }
     ]
   },
   {
     "city": "連江縣",
+    "city_en": "Lienchiang County",
     "districts": [
       {
         "zip": "209",
-        "name": "南竿鄉"
+        "name": "南竿鄉",
+        "name_en": "Nangan Township"
       },
       {
         "zip": "210",
-        "name": "北竿鄉"
+        "name": "北竿鄉",
+        "name_en": "Beigan Township"
       },
       {
         "zip": "211",
-        "name": "莒光鄉"
+        "name": "莒光鄉",
+        "name_en": "Juguang Township"
       },
       {
         "zip": "212",
-        "name": "東引鄉"
+        "name": "東引鄉",
+        "name_en": "Dongyin Township"
       }
     ]
   },
   {
     "city": "宜蘭縣",
+    "city_en": "Yilan County",
     "districts": [
       {
         "zip": "260",
-        "name": "宜蘭市"
+        "name": "宜蘭市",
+        "name_en": "Yilan City"
       },
       {
         "zip": "261",
-        "name": "頭城鎮"
+        "name": "頭城鎮",
+        "name_en": "Toucheng Township"
       },
       {
         "zip": "262",
-        "name": "礁溪鄉"
+        "name": "礁溪鄉",
+        "name_en": "Jiaoxi Township"
       },
       {
         "zip": "263",
-        "name": "壯圍鄉"
+        "name": "壯圍鄉",
+        "name_en": "Zhuangwei Township"
       },
       {
         "zip": "264",
-        "name": "員山鄉"
+        "name": "員山鄉",
+        "name_en": "Yuanshan Township"
       },
       {
         "zip": "265",
-        "name": "羅東鎮"
+        "name": "羅東鎮",
+        "name_en": "Luodong Township"
       },
       {
         "zip": "266",
-        "name": "三星鄉"
+        "name": "三星鄉",
+        "name_en": "Sanxing Township"
       },
       {
         "zip": "267",
-        "name": "大同鄉"
+        "name": "大同鄉",
+        "name_en": "Datong Township"
       },
       {
         "zip": "268",
-        "name": "五結鄉"
+        "name": "五結鄉",
+        "name_en": "Wujie Township"
       },
       {
         "zip": "269",
-        "name": "冬山鄉"
+        "name": "冬山鄉",
+        "name_en": "Dongshan Township"
       },
       {
         "zip": "270",
-        "name": "蘇澳鎮"
+        "name": "蘇澳鎮",
+        "name_en": "Su’ao Township"
       },
       {
         "zip": "272",
-        "name": "南澳鄉"
+        "name": "南澳鄉",
+        "name_en": "Nan’ao Township"
       },
       {
         "zip": "290",
-        "name": "釣魚台"
+        "name": "釣魚台",
+        "name_en": "Diaoyutai"
       }
     ]
   },
   {
     "city": "新竹市",
+    "city_en": "Hsinchu City",
     "districts": [
       {
         "zip": "300",
-        "name": "東區"
+        "name": "東區",
+        "name_en": "East Dist."
       },
       {
         "zip": "300",
-        "name": "北區"
+        "name": "北區",
+        "name_en": "North Dist."
       },
       {
         "zip": "300",
-        "name": "香山區"
+        "name": "香山區",
+        "name_en": "Xiangshan Dist."
       }
     ]
   },
   {
     "city": "新竹縣",
+    "city_en": "Hsinchu County",
     "districts": [
       {
         "zip": "302",
-        "name": "竹北市"
+        "name": "竹北市",
+        "name_en": "Zhubei City"
       },
       {
         "zip": "303",
-        "name": "湖口鄉"
+        "name": "湖口鄉",
+        "name_en": "Hukou Township"
       },
       {
         "zip": "304",
-        "name": "新豐鄉"
+        "name": "新豐鄉",
+        "name_en": "Xinfeng Township"
       },
       {
         "zip": "305",
-        "name": "新埔鎮"
+        "name": "新埔鎮",
+        "name_en": "Xinpu Township"
       },
       {
         "zip": "306",
-        "name": "關西鎮"
+        "name": "關西鎮",
+        "name_en": "Guanxi Township"
       },
       {
         "zip": "307",
-        "name": "芎林鄉"
+        "name": "芎林鄉",
+        "name_en": "Qionglin Township"
       },
       {
         "zip": "308",
-        "name": "寶山鄉"
+        "name": "寶山鄉",
+        "name_en": "Baoshan Township"
       },
       {
         "zip": "310",
-        "name": "竹東鎮"
+        "name": "竹東鎮",
+        "name_en": "Zhudong Township"
       },
       {
         "zip": "311",
-        "name": "五峰鄉"
+        "name": "五峰鄉",
+        "name_en": "Wufeng Township"
       },
       {
         "zip": "312",
-        "name": "橫山鄉"
+        "name": "橫山鄉",
+        "name_en": "Hengshan Township"
       },
       {
         "zip": "313",
-        "name": "尖石鄉"
+        "name": "尖石鄉",
+        "name_en": "Jianshi Township"
       },
       {
         "zip": "314",
-        "name": "北埔鄉"
+        "name": "北埔鄉",
+        "name_en": "Beipu Township"
       },
       {
         "zip": "315",
-        "name": "峨眉鄉"
+        "name": "峨眉鄉",
+        "name_en": "Emei Township"
       }
     ]
   },
   {
     "city": "桃園市",
+    "city_en": "Taoyuan City",
     "districts": [
       {
         "zip": "320",
-        "name": "中壢區"
+        "name": "中壢區",
+        "name_en": "Zhongli Dist."
       },
       {
         "zip": "324",
-        "name": "平鎮區"
+        "name": "平鎮區",
+        "name_en": "Pingzhen Dist."
       },
       {
         "zip": "325",
-        "name": "龍潭區"
+        "name": "龍潭區",
+        "name_en": "Longtan Dist."
       },
       {
         "zip": "326",
-        "name": "楊梅區"
+        "name": "楊梅區",
+        "name_en": "Yangmei Dist."
       },
       {
         "zip": "327",
-        "name": "新屋區"
+        "name": "新屋區",
+        "name_en": "Xinwu Dist."
       },
       {
         "zip": "328",
-        "name": "觀音區"
+        "name": "觀音區",
+        "name_en": "Guanyin Dist."
       },
       {
         "zip": "330",
-        "name": "桃園區"
+        "name": "桃園區",
+        "name_en": "Taoyuan Dist."
       },
       {
         "zip": "333",
-        "name": "龜山區"
+        "name": "龜山區",
+        "name_en": "Guishan Dist."
       },
       {
         "zip": "334",
-        "name": "八德區"
+        "name": "八德區",
+        "name_en": "Bade Dist."
       },
       {
         "zip": "335",
-        "name": "大溪區"
+        "name": "大溪區",
+        "name_en": "Daxi Dist."
       },
       {
         "zip": "336",
-        "name": "復興區"
+        "name": "復興區",
+        "name_en": "Fuxing Dist."
       },
       {
         "zip": "337",
-        "name": "大園區"
+        "name": "大園區",
+        "name_en": "Dayuan Dist."
       },
       {
         "zip": "338",
-        "name": "蘆竹區"
+        "name": "蘆竹區",
+        "name_en": "Luzhu Dist."
       }
     ]
   },
   {
     "city": "苗栗縣",
+    "city_en": "Miaoli County",
     "districts": [
       {
         "zip": "350",
-        "name": "竹南鎮"
+        "name": "竹南鎮",
+        "name_en": "Zhunan Township"
       },
       {
         "zip": "351",
-        "name": "頭份市"
+        "name": "頭份市",
+        "name_en": "Toufen City"
       },
       {
         "zip": "352",
-        "name": "三灣鄉"
+        "name": "三灣鄉",
+        "name_en": "Sanwan Township"
       },
       {
         "zip": "353",
-        "name": "南庄鄉"
+        "name": "南庄鄉",
+        "name_en": "Nanzhuang Township"
       },
       {
         "zip": "354",
-        "name": "獅潭鄉"
+        "name": "獅潭鄉",
+        "name_en": "Shitan Township"
       },
       {
         "zip": "356",
-        "name": "後龍鎮"
+        "name": "後龍鎮",
+        "name_en": "Houlong Township"
       },
       {
         "zip": "357",
-        "name": "通霄鎮"
+        "name": "通霄鎮",
+        "name_en": "Tongxiao Township"
       },
       {
         "zip": "358",
-        "name": "苑裡鎮"
+        "name": "苑裡鎮",
+        "name_en": "Yuanli Township"
       },
       {
         "zip": "360",
-        "name": "苗栗市"
+        "name": "苗栗市",
+        "name_en": "Miaoli City"
       },
       {
         "zip": "361",
-        "name": "造橋鄉"
+        "name": "造橋鄉",
+        "name_en": "Zaoqiao Township"
       },
       {
         "zip": "362",
-        "name": "頭屋鄉"
+        "name": "頭屋鄉",
+        "name_en": "Touwu Township"
       },
       {
         "zip": "363",
-        "name": "公館鄉"
+        "name": "公館鄉",
+        "name_en": "Gongguan Township"
       },
       {
         "zip": "364",
-        "name": "大湖鄉"
+        "name": "大湖鄉",
+        "name_en": "Dahu Township"
       },
       {
         "zip": "365",
-        "name": "泰安鄉"
+        "name": "泰安鄉",
+        "name_en": "Tai’an Township"
       },
       {
         "zip": "366",
-        "name": "銅鑼鄉"
+        "name": "銅鑼鄉",
+        "name_en": "Tongluo Township"
       },
       {
         "zip": "367",
-        "name": "三義鄉"
+        "name": "三義鄉",
+        "name_en": "Sanyi Township"
       },
       {
         "zip": "368",
-        "name": "西湖鄉"
+        "name": "西湖鄉",
+        "name_en": "Xihu Township"
       },
       {
         "zip": "369",
-        "name": "卓蘭鎮"
+        "name": "卓蘭鎮",
+        "name_en": "Zhuolan Township"
       }
     ]
   },
   {
     "city": "臺中市",
+    "city_en": "Taichung City",
     "districts": [
       {
         "zip": "400",
-        "name": "中區"
+        "name": "中區",
+        "name_en": "Central Dist."
       },
       {
         "zip": "401",
-        "name": "東區"
+        "name": "東區",
+        "name_en": "East Dist."
       },
       {
         "zip": "402",
-        "name": "南區"
+        "name": "南區",
+        "name_en": "South Dist."
       },
       {
         "zip": "403",
-        "name": "西區"
+        "name": "西區",
+        "name_en": "West Dist."
       },
       {
         "zip": "404",
-        "name": "北區"
+        "name": "北區",
+        "name_en": "North Dist."
       },
       {
         "zip": "406",
-        "name": "北屯區"
+        "name": "北屯區",
+        "name_en": "Beitun Dist."
       },
       {
         "zip": "407",
-        "name": "西屯區"
+        "name": "西屯區",
+        "name_en": "Xitun Dist."
       },
       {
         "zip": "408",
-        "name": "南屯區"
+        "name": "南屯區",
+        "name_en": "Nantun Dist."
       },
       {
         "zip": "411",
-        "name": "太平區"
+        "name": "太平區",
+        "name_en": "Taiping Dist."
       },
       {
         "zip": "412",
-        "name": "大里區"
+        "name": "大里區",
+        "name_en": "Dali Dist."
       },
       {
         "zip": "413",
-        "name": "霧峰區"
+        "name": "霧峰區",
+        "name_en": "Wufeng Dist."
       },
       {
         "zip": "414",
-        "name": "烏日區"
+        "name": "烏日區",
+        "name_en": "Wuri Dist."
       },
       {
         "zip": "420",
-        "name": "豐原區"
+        "name": "豐原區",
+        "name_en": "Fengyuan Dist."
       },
       {
         "zip": "421",
-        "name": "后里區"
+        "name": "后里區",
+        "name_en": "Houli Dist."
       },
       {
         "zip": "422",
-        "name": "石岡區"
+        "name": "石岡區",
+        "name_en": "Shigang Dist."
       },
       {
         "zip": "423",
-        "name": "東勢區"
+        "name": "東勢區",
+        "name_en": "Dongshi Dist."
       },
       {
         "zip": "424",
-        "name": "和平區"
+        "name": "和平區",
+        "name_en": "Heping Dist."
       },
       {
         "zip": "426",
-        "name": "新社區"
+        "name": "新社區",
+        "name_en": "Xinshe Dist."
       },
       {
         "zip": "427",
-        "name": "潭子區"
+        "name": "潭子區",
+        "name_en": "Tanzi Dist."
       },
       {
         "zip": "428",
-        "name": "大雅區"
+        "name": "大雅區",
+        "name_en": "Daya Dist."
       },
       {
         "zip": "429",
-        "name": "神岡區"
+        "name": "神岡區",
+        "name_en": "Shengang Dist."
       },
       {
         "zip": "432",
-        "name": "大肚區"
+        "name": "大肚區",
+        "name_en": "Dadu Dist."
       },
       {
         "zip": "433",
-        "name": "沙鹿區"
+        "name": "沙鹿區",
+        "name_en": "Shalu Dist."
       },
       {
         "zip": "434",
-        "name": "龍井區"
+        "name": "龍井區",
+        "name_en": "Longjing Dist."
       },
       {
         "zip": "435",
-        "name": "梧棲區"
+        "name": "梧棲區",
+        "name_en": "Wuqi Dist."
       },
       {
         "zip": "436",
-        "name": "清水區"
+        "name": "清水區",
+        "name_en": "Qingshui Dist."
       },
       {
         "zip": "437",
-        "name": "大甲區"
+        "name": "大甲區",
+        "name_en": "Dajia Dist."
       },
       {
         "zip": "438",
-        "name": "外埔區"
+        "name": "外埔區",
+        "name_en": "Waipu Dist."
       },
       {
         "zip": "439",
-        "name": "大安區"
+        "name": "大安區",
+        "name_en": "Da’an Dist."
       }
     ]
   },
   {
     "city": "彰化縣",
+    "city_en": "Changhua County",
     "districts": [
       {
         "zip": "500",
-        "name": "彰化市"
+        "name": "彰化市",
+        "name_en": "Changhua City"
       },
       {
         "zip": "502",
-        "name": "芬園鄉"
+        "name": "芬園鄉",
+        "name_en": "Fenyuan Township"
       },
       {
         "zip": "503",
-        "name": "花壇鄉"
+        "name": "花壇鄉",
+        "name_en": "Huatan Township"
       },
       {
         "zip": "504",
-        "name": "秀水鄉"
+        "name": "秀水鄉",
+        "name_en": "Xiushui Township"
       },
       {
         "zip": "505",
-        "name": "鹿港鎮"
+        "name": "鹿港鎮",
+        "name_en": "Lukang Township"
       },
       {
         "zip": "506",
-        "name": "福興鄉"
+        "name": "福興鄉",
+        "name_en": "Fuxing Township"
       },
       {
         "zip": "507",
-        "name": "線西鄉"
+        "name": "線西鄉",
+        "name_en": "Xianxi Township"
       },
       {
         "zip": "508",
-        "name": "和美鎮"
+        "name": "和美鎮",
+        "name_en": "Hemei Township"
       },
       {
         "zip": "509",
-        "name": "伸港鄉"
+        "name": "伸港鄉",
+        "name_en": "Shengang Township"
       },
       {
         "zip": "510",
-        "name": "員林市"
+        "name": "員林市",
+        "name_en": "Yuanlin City"
       },
       {
         "zip": "511",
-        "name": "社頭鄉"
+        "name": "社頭鄉",
+        "name_en": "Shetou Township"
       },
       {
         "zip": "512",
-        "name": "永靖鄉"
+        "name": "永靖鄉",
+        "name_en": "Yongjing Township"
       },
       {
         "zip": "513",
-        "name": "埔心鄉"
+        "name": "埔心鄉",
+        "name_en": "Puxin Township"
       },
       {
         "zip": "514",
-        "name": "溪湖鎮"
+        "name": "溪湖鎮",
+        "name_en": "Xihu Township"
       },
       {
         "zip": "515",
-        "name": "大村鄉"
+        "name": "大村鄉",
+        "name_en": "Dacun Township"
       },
       {
         "zip": "516",
-        "name": "埔鹽鄉"
+        "name": "埔鹽鄉",
+        "name_en": "Puyan Township"
       },
       {
         "zip": "520",
-        "name": "田中鎮"
+        "name": "田中鎮",
+        "name_en": "Tianzhong Township"
       },
       {
         "zip": "521",
-        "name": "北斗鎮"
+        "name": "北斗鎮",
+        "name_en": "Beidou Township"
       },
       {
         "zip": "522",
-        "name": "田尾鄉"
+        "name": "田尾鄉",
+        "name_en": "Tianwei Township"
       },
       {
         "zip": "523",
-        "name": "埤頭鄉"
+        "name": "埤頭鄉",
+        "name_en": "Pitou Township"
       },
       {
         "zip": "524",
-        "name": "溪州鄉"
+        "name": "溪州鄉",
+        "name_en": "Xizhou Township"
       },
       {
         "zip": "525",
-        "name": "竹塘鄉"
+        "name": "竹塘鄉",
+        "name_en": "Zhutang Township"
       },
       {
         "zip": "526",
-        "name": "二林鎮"
+        "name": "二林鎮",
+        "name_en": "Erlin Township"
       },
       {
         "zip": "527",
-        "name": "大城鄉"
+        "name": "大城鄉",
+        "name_en": "Dacheng Township"
       },
       {
         "zip": "528",
-        "name": "芳苑鄉"
+        "name": "芳苑鄉",
+        "name_en": "Fangyuan Township"
       },
       {
         "zip": "530",
-        "name": "二水鄉"
+        "name": "二水鄉",
+        "name_en": "Ershui Township"
       }
     ]
   },
   {
     "city": "南投縣",
+    "city_en": "Nantou County",
     "districts": [
       {
         "zip": "540",
-        "name": "南投市"
+        "name": "南投市",
+        "name_en": "Nantou City"
       },
       {
         "zip": "541",
-        "name": "中寮鄉"
+        "name": "中寮鄉",
+        "name_en": "Zhongliao Township"
       },
       {
         "zip": "542",
-        "name": "草屯鎮"
+        "name": "草屯鎮",
+        "name_en": "Caotun Township"
       },
       {
         "zip": "544",
-        "name": "國姓鄉"
+        "name": "國姓鄉",
+        "name_en": "Guoxing Township"
       },
       {
         "zip": "545",
-        "name": "埔里鎮"
+        "name": "埔里鎮",
+        "name_en": "Puli Township"
       },
       {
         "zip": "546",
-        "name": "仁愛鄉"
+        "name": "仁愛鄉",
+        "name_en": "Ren’ai Township"
       },
       {
         "zip": "551",
-        "name": "名間鄉"
+        "name": "名間鄉",
+        "name_en": "Mingjian Township"
       },
       {
         "zip": "552",
-        "name": "集集鎮"
+        "name": "集集鎮",
+        "name_en": "Jiji Township"
       },
       {
         "zip": "553",
-        "name": "水里鄉"
+        "name": "水里鄉",
+        "name_en": "Shuili Township"
       },
       {
         "zip": "555",
-        "name": "魚池鄉"
+        "name": "魚池鄉",
+        "name_en": "Yuchi Township"
       },
       {
         "zip": "556",
-        "name": "信義鄉"
+        "name": "信義鄉",
+        "name_en": "Xinyi Township"
       },
       {
         "zip": "557",
-        "name": "竹山鎮"
+        "name": "竹山鎮",
+        "name_en": "Zhushan Township"
       },
       {
         "zip": "558",
-        "name": "鹿谷鄉"
+        "name": "鹿谷鄉",
+        "name_en": "Lugu Township"
       }
     ]
   },
   {
     "city": "嘉義市",
+    "city_en": "Chiayi City",
     "districts": [
       {
         "zip": "600",
-        "name": "東區"
+        "name": "東區",
+        "name_en": "East Dist."
       },
       {
         "zip": "600",
-        "name": "西區"
+        "name": "西區",
+        "name_en": "West Dist."
       }
     ]
   },
   {
     "city": "嘉義縣",
+    "city_en": "Chiayi County",
     "districts": [
       {
         "zip": "602",
-        "name": "番路鄉"
+        "name": "番路鄉",
+        "name_en": "Fanlu Township"
       },
       {
         "zip": "603",
-        "name": "梅山鄉"
+        "name": "梅山鄉",
+        "name_en": "Meishan Township"
       },
       {
         "zip": "604",
-        "name": "竹崎鄉"
+        "name": "竹崎鄉",
+        "name_en": "Zhuqi Township"
       },
       {
         "zip": "605",
-        "name": "阿里山鄉"
+        "name": "阿里山鄉",
+        "name_en": "Alishan Township"
       },
       {
         "zip": "606",
-        "name": "中埔鄉"
+        "name": "中埔鄉",
+        "name_en": "Zhongpu Township"
       },
       {
         "zip": "607",
-        "name": "大埔鄉"
+        "name": "大埔鄉",
+        "name_en": "Dapu Township"
       },
       {
         "zip": "608",
-        "name": "水上鄉"
+        "name": "水上鄉",
+        "name_en": "Shuishang Township"
       },
       {
         "zip": "611",
-        "name": "鹿草鄉"
+        "name": "鹿草鄉",
+        "name_en": "Lucao Township"
       },
       {
         "zip": "612",
-        "name": "太保市"
+        "name": "太保市",
+        "name_en": "Taibao City"
       },
       {
         "zip": "613",
-        "name": "朴子市"
+        "name": "朴子市",
+        "name_en": "Puzi City"
       },
       {
         "zip": "614",
-        "name": "東石鄉"
+        "name": "東石鄉",
+        "name_en": "Dongshi Township"
       },
       {
         "zip": "615",
-        "name": "六腳鄉"
+        "name": "六腳鄉",
+        "name_en": "Liujiao Township"
       },
       {
         "zip": "616",
-        "name": "新港鄉"
+        "name": "新港鄉",
+        "name_en": "Xingang Township"
       },
       {
         "zip": "621",
-        "name": "民雄鄉"
+        "name": "民雄鄉",
+        "name_en": "Minxiong Township"
       },
       {
         "zip": "622",
-        "name": "大林鎮"
+        "name": "大林鎮",
+        "name_en": "Dalin Township"
       },
       {
         "zip": "623",
-        "name": "溪口鄉"
+        "name": "溪口鄉",
+        "name_en": "Xikou Township"
       },
       {
         "zip": "624",
-        "name": "義竹鄉"
+        "name": "義竹鄉",
+        "name_en": "Yizhu Township"
       },
       {
         "zip": "625",
-        "name": "布袋鎮"
+        "name": "布袋鎮",
+        "name_en": "Budai Township"
       }
     ]
   },
   {
     "city": "雲林縣",
+    "city_en": "Yunlin County",
     "districts": [
       {
         "zip": "630",
-        "name": "斗南鎮"
+        "name": "斗南鎮",
+        "name_en": "Dounan Township"
       },
       {
         "zip": "631",
-        "name": "大埤鄉"
+        "name": "大埤鄉",
+        "name_en": "Dapi Township"
       },
       {
         "zip": "632",
-        "name": "虎尾鎮"
+        "name": "虎尾鎮",
+        "name_en": "Huwei Township"
       },
       {
         "zip": "633",
-        "name": "土庫鎮"
+        "name": "土庫鎮",
+        "name_en": "Tuku Township"
       },
       {
         "zip": "634",
-        "name": "褒忠鄉"
+        "name": "褒忠鄉",
+        "name_en": "Baozhong Township"
       },
       {
         "zip": "635",
-        "name": "東勢鄉"
+        "name": "東勢鄉",
+        "name_en": "Dongshi Township"
       },
       {
         "zip": "636",
-        "name": "臺西鄉"
+        "name": "臺西鄉",
+        "name_en": "Taixi Township"
       },
       {
         "zip": "637",
-        "name": "崙背鄉"
+        "name": "崙背鄉",
+        "name_en": "Lunbei Township"
       },
       {
         "zip": "638",
-        "name": "麥寮鄉"
+        "name": "麥寮鄉",
+        "name_en": "Mailiao Township"
       },
       {
         "zip": "640",
-        "name": "斗六市"
+        "name": "斗六市",
+        "name_en": "Douliu City"
       },
       {
         "zip": "643",
-        "name": "林內鄉"
+        "name": "林內鄉",
+        "name_en": "Linnei Township"
       },
       {
         "zip": "646",
-        "name": "古坑鄉"
+        "name": "古坑鄉",
+        "name_en": "Gukeng Township"
       },
       {
         "zip": "647",
-        "name": "莿桐鄉"
+        "name": "莿桐鄉",
+        "name_en": "Citong Township"
       },
       {
         "zip": "648",
-        "name": "西螺鎮"
+        "name": "西螺鎮",
+        "name_en": "Xiluo Township"
       },
       {
         "zip": "649",
-        "name": "二崙鄉"
+        "name": "二崙鄉",
+        "name_en": "Erlun Township"
       },
       {
         "zip": "651",
-        "name": "北港鎮"
+        "name": "北港鎮",
+        "name_en": "Beigang Township"
       },
       {
         "zip": "652",
-        "name": "水林鄉"
+        "name": "水林鄉",
+        "name_en": "Shuilin Township"
       },
       {
         "zip": "653",
-        "name": "口湖鄉"
+        "name": "口湖鄉",
+        "name_en": "Kouhu Township"
       },
       {
         "zip": "654",
-        "name": "四湖鄉"
+        "name": "四湖鄉",
+        "name_en": "Sihu Township"
       },
       {
         "zip": "655",
-        "name": "元長鄉"
+        "name": "元長鄉",
+        "name_en": "Yuanzhang Township"
       }
     ]
   },
   {
     "city": "臺南市",
+    "city_en": "Tainan City",
     "districts": [
       {
         "zip": "700",
-        "name": "中西區"
+        "name": "中西區",
+        "name_en": "West Central Dist."
       },
       {
         "zip": "701",
-        "name": "東區"
+        "name": "東區",
+        "name_en": "East Dist."
       },
       {
         "zip": "702",
-        "name": "南區"
+        "name": "南區",
+        "name_en": "South Dist."
       },
       {
         "zip": "704",
-        "name": "北區"
+        "name": "北區",
+        "name_en": "North Dist."
       },
       {
         "zip": "708",
-        "name": "安平區"
+        "name": "安平區",
+        "name_en": "Anping Dist."
       },
       {
         "zip": "709",
-        "name": "安南區"
+        "name": "安南區",
+        "name_en": "Annan Dist."
       },
       {
         "zip": "710",
-        "name": "永康區"
+        "name": "永康區",
+        "name_en": "Yongkang Dist."
       },
       {
         "zip": "711",
-        "name": "歸仁區"
+        "name": "歸仁區",
+        "name_en": "Guiren Dist."
       },
       {
         "zip": "712",
-        "name": "新化區"
+        "name": "新化區",
+        "name_en": "Xinhua Dist."
       },
       {
         "zip": "713",
-        "name": "左鎮區"
+        "name": "左鎮區",
+        "name_en": "Zuozhen Dist."
       },
       {
         "zip": "714",
-        "name": "玉井區"
+        "name": "玉井區",
+        "name_en": "Yujing Dist."
       },
       {
         "zip": "715",
-        "name": "楠西區"
+        "name": "楠西區",
+        "name_en": "Nanxi Dist."
       },
       {
         "zip": "716",
-        "name": "南化區"
+        "name": "南化區",
+        "name_en": "Nanhua Dist."
       },
       {
         "zip": "717",
-        "name": "仁德區"
+        "name": "仁德區",
+        "name_en": "Rende Dist."
       },
       {
         "zip": "718",
-        "name": "關廟區"
+        "name": "關廟區",
+        "name_en": "Guanmiao Dist."
       },
       {
         "zip": "719",
-        "name": "龍崎區"
+        "name": "龍崎區",
+        "name_en": "Longqi Dist."
       },
       {
         "zip": "720",
-        "name": "官田區"
+        "name": "官田區",
+        "name_en": "Guantian Dist."
       },
       {
         "zip": "721",
-        "name": "麻豆區"
+        "name": "麻豆區",
+        "name_en": "Madou Dist."
       },
       {
         "zip": "722",
-        "name": "佳里區"
+        "name": "佳里區",
+        "name_en": "Jiali Dist."
       },
       {
         "zip": "723",
-        "name": "西港區"
+        "name": "西港區",
+        "name_en": "Xigang Dist."
       },
       {
         "zip": "724",
-        "name": "七股區"
+        "name": "七股區",
+        "name_en": "Qigu Dist."
       },
       {
         "zip": "725",
-        "name": "將軍區"
+        "name": "將軍區",
+        "name_en": "Jiangjun Dist."
       },
       {
         "zip": "726",
-        "name": "學甲區"
+        "name": "學甲區",
+        "name_en": "Xuejia Dist."
       },
       {
         "zip": "727",
-        "name": "北門區"
+        "name": "北門區",
+        "name_en": "Beimen Dist."
       },
       {
         "zip": "730",
-        "name": "新營區"
+        "name": "新營區",
+        "name_en": "Xinying Dist."
       },
       {
         "zip": "731",
-        "name": "後壁區"
+        "name": "後壁區",
+        "name_en": "Houbi Dist."
       },
       {
         "zip": "732",
-        "name": "白河區"
+        "name": "白河區",
+        "name_en": "Baihe Dist."
       },
       {
         "zip": "733",
-        "name": "東山區"
+        "name": "東山區",
+        "name_en": "Dongshan Dist."
       },
       {
         "zip": "734",
-        "name": "六甲區"
+        "name": "六甲區",
+        "name_en": "Liujia Dist."
       },
       {
         "zip": "735",
-        "name": "下營區"
+        "name": "下營區",
+        "name_en": "Xiaying Dist."
       },
       {
         "zip": "736",
-        "name": "柳營區"
+        "name": "柳營區",
+        "name_en": "Liuying Dist."
       },
       {
         "zip": "737",
-        "name": "鹽水區"
+        "name": "鹽水區",
+        "name_en": "Yanshui Dist."
       },
       {
         "zip": "741",
-        "name": "善化區"
+        "name": "善化區",
+        "name_en": "Shanhua Dist."
       },
       {
         "zip": "742",
-        "name": "大內區"
+        "name": "大內區",
+        "name_en": "Danei Dist."
       },
       {
         "zip": "743",
-        "name": "山上區"
+        "name": "山上區",
+        "name_en": "Shanshang Dist."
       },
       {
         "zip": "744",
-        "name": "新市區"
+        "name": "新市區",
+        "name_en": "Xinshi Dist."
       },
       {
         "zip": "745",
-        "name": "安定區"
+        "name": "安定區",
+        "name_en": "Anding Dist."
       }
     ]
   },
   {
     "city": "高雄市",
+    "city_en": "Kaohsiung City",
     "districts": [
       {
         "zip": "800",
-        "name": "新興區"
+        "name": "新興區",
+        "name_en": "Xinxing Dist."
       },
       {
         "zip": "801",
-        "name": "前金區"
+        "name": "前金區",
+        "name_en": "Qianjin Dist."
       },
       {
         "zip": "802",
-        "name": "苓雅區"
+        "name": "苓雅區",
+        "name_en": "Lingya Dist."
       },
       {
         "zip": "803",
-        "name": "鹽埕區"
+        "name": "鹽埕區",
+        "name_en": "Yancheng Dist."
       },
       {
         "zip": "804",
-        "name": "鼓山區"
+        "name": "鼓山區",
+        "name_en": "Gushan Dist."
       },
       {
         "zip": "805",
-        "name": "旗津區"
+        "name": "旗津區",
+        "name_en": "Qijin Dist."
       },
       {
         "zip": "806",
-        "name": "前鎮區"
+        "name": "前鎮區",
+        "name_en": "Qianzhen Dist."
       },
       {
         "zip": "807",
-        "name": "三民區"
+        "name": "三民區",
+        "name_en": "Sanmin Dist."
       },
       {
         "zip": "811",
-        "name": "楠梓區"
+        "name": "楠梓區",
+        "name_en": "Nanzi Dist."
       },
       {
         "zip": "812",
-        "name": "小港區"
+        "name": "小港區",
+        "name_en": "Xiaogang Dist."
       },
       {
         "zip": "813",
-        "name": "左營區"
+        "name": "左營區",
+        "name_en": "Zuoying Dist."
       },
       {
         "zip": "814",
-        "name": "仁武區"
+        "name": "仁武區",
+        "name_en": "Renwu Dist."
       },
       {
         "zip": "815",
-        "name": "大社區"
+        "name": "大社區",
+        "name_en": "Dashe Dist."
       },
       {
         "zip": "817",
-        "name": "東沙群島"
+        "name": "東沙群島",
+        "name_en": "Dongsha Islands"
       },
       {
         "zip": "819",
-        "name": "南沙群島"
+        "name": "南沙群島",
+        "name_en": "Nansha Islands"
       },
       {
         "zip": "820",
-        "name": "岡山區"
+        "name": "岡山區",
+        "name_en": "Gangshan Dist."
       },
       {
         "zip": "821",
-        "name": "路竹區"
+        "name": "路竹區",
+        "name_en": "Luzhu Dist."
       },
       {
         "zip": "822",
-        "name": "阿蓮區"
+        "name": "阿蓮區",
+        "name_en": "Alian Dist."
       },
       {
         "zip": "823",
-        "name": "田寮區"
+        "name": "田寮區",
+        "name_en": "Tianliao Dist."
       },
       {
         "zip": "824",
-        "name": "燕巢區"
+        "name": "燕巢區",
+        "name_en": "Yanchao Dist."
       },
       {
         "zip": "825",
-        "name": "橋頭區"
+        "name": "橋頭區",
+        "name_en": "Qiaotou Dist."
       },
       {
         "zip": "826",
-        "name": "梓官區"
+        "name": "梓官區",
+        "name_en": "Ziguan Dist."
       },
       {
         "zip": "827",
-        "name": "彌陀區"
+        "name": "彌陀區",
+        "name_en": "Mituo Dist."
       },
       {
         "zip": "828",
-        "name": "永安區"
+        "name": "永安區",
+        "name_en": "Yong’an Dist."
       },
       {
         "zip": "829",
-        "name": "湖內區"
+        "name": "湖內區",
+        "name_en": "Hunei Dist."
       },
       {
         "zip": "830",
-        "name": "鳳山區"
+        "name": "鳳山區",
+        "name_en": "Fengshan Dist."
       },
       {
         "zip": "831",
-        "name": "大寮區"
+        "name": "大寮區",
+        "name_en": "Daliao Dist."
       },
       {
         "zip": "832",
-        "name": "林園區"
+        "name": "林園區",
+        "name_en": "Linyuan Dist."
       },
       {
         "zip": "833",
-        "name": "鳥松區"
+        "name": "鳥松區",
+        "name_en": "Niaosong Dist."
       },
       {
         "zip": "840",
-        "name": "大樹區"
+        "name": "大樹區",
+        "name_en": "Dashu Dist."
       },
       {
         "zip": "842",
-        "name": "旗山區"
+        "name": "旗山區",
+        "name_en": "Qishan Dist."
       },
       {
         "zip": "843",
-        "name": "美濃區"
+        "name": "美濃區",
+        "name_en": "Meinong Dist."
       },
       {
         "zip": "844",
-        "name": "六龜區"
+        "name": "六龜區",
+        "name_en": "Liugui Dist."
       },
       {
         "zip": "845",
-        "name": "內門區"
+        "name": "內門區",
+        "name_en": "Neimen Dist."
       },
       {
         "zip": "846",
-        "name": "杉林區"
+        "name": "杉林區",
+        "name_en": "Shanlin Dist."
       },
       {
         "zip": "847",
-        "name": "甲仙區"
+        "name": "甲仙區",
+        "name_en": "Jiaxian Dist."
       },
       {
         "zip": "848",
-        "name": "桃源區"
+        "name": "桃源區",
+        "name_en": "Taoyuan Dist."
       },
       {
         "zip": "849",
-        "name": "那瑪夏區"
+        "name": "那瑪夏區",
+        "name_en": "Namaxia Dist."
       },
       {
         "zip": "851",
-        "name": "茂林區"
+        "name": "茂林區",
+        "name_en": "Maolin Dist."
       },
       {
         "zip": "852",
-        "name": "茄萣區"
+        "name": "茄萣區",
+        "name_en": "Qieding Dist."
       }
     ]
   },
   {
     "city": "澎湖縣",
+    "city_en": "Penghu County",
     "districts": [
       {
         "zip": "880",
-        "name": "馬公市"
+        "name": "馬公市",
+        "name_en": "Magong City"
       },
       {
         "zip": "881",
-        "name": "西嶼鄉"
+        "name": "西嶼鄉",
+        "name_en": "Xiyu Township"
       },
       {
         "zip": "882",
-        "name": "望安鄉"
+        "name": "望安鄉",
+        "name_en": "Wang’an Township"
       },
       {
         "zip": "883",
-        "name": "七美鄉"
+        "name": "七美鄉",
+        "name_en": "Qimei Township"
       },
       {
         "zip": "884",
-        "name": "白沙鄉"
+        "name": "白沙鄉",
+        "name_en": "Baisha Township"
       },
       {
         "zip": "885",
-        "name": "湖西鄉"
+        "name": "湖西鄉",
+        "name_en": "Huxi Township"
       }
     ]
   },
   {
     "city": "金門縣",
+    "city_en": "Kinmen County",
     "districts": [
       {
         "zip": "890",
-        "name": "金沙鎮"
+        "name": "金沙鎮",
+        "name_en": "Jinsha Township"
       },
       {
         "zip": "891",
-        "name": "金湖鎮"
+        "name": "金湖鎮",
+        "name_en": "Jinhu Township"
       },
       {
         "zip": "892",
-        "name": "金寧鄉"
+        "name": "金寧鄉",
+        "name_en": "Jinning Township"
       },
       {
         "zip": "893",
-        "name": "金城鎮"
+        "name": "金城鎮",
+        "name_en": "Jincheng Township"
       },
       {
         "zip": "894",
-        "name": "烈嶼鄉"
+        "name": "烈嶼鄉",
+        "name_en": "Lieyu Township"
       },
       {
         "zip": "896",
-        "name": "烏坵鄉"
+        "name": "烏坵鄉",
+        "name_en": "Wuqiu Township"
       }
     ]
   },
   {
     "city": "屏東縣",
+    "city_en": "Pingtung County",
     "districts": [
       {
         "zip": "900",
-        "name": "屏東市"
+        "name": "屏東市",
+        "name_en": "Pingtung City"
       },
       {
         "zip": "901",
-        "name": "三地門鄉"
+        "name": "三地門鄉",
+        "name_en": "Sandimen Township"
       },
       {
         "zip": "902",
-        "name": "霧臺鄉"
+        "name": "霧臺鄉",
+        "name_en": "Wutai Township"
       },
       {
         "zip": "903",
-        "name": "瑪家鄉"
+        "name": "瑪家鄉",
+        "name_en": "Majia Township"
       },
       {
         "zip": "904",
-        "name": "九如鄉"
+        "name": "九如鄉",
+        "name_en": "Jiuru Township"
       },
       {
         "zip": "905",
-        "name": "里港鄉"
+        "name": "里港鄉",
+        "name_en": "Ligang Township"
       },
       {
         "zip": "906",
-        "name": "高樹鄉"
+        "name": "高樹鄉",
+        "name_en": "Gaoshu Township"
       },
       {
         "zip": "907",
-        "name": "鹽埔鄉"
+        "name": "鹽埔鄉",
+        "name_en": "Yanpu Township"
       },
       {
         "zip": "908",
-        "name": "長治鄉"
+        "name": "長治鄉",
+        "name_en": "Changzhi Township"
       },
       {
         "zip": "909",
-        "name": "麟洛鄉"
+        "name": "麟洛鄉",
+        "name_en": "Linluo Township"
       },
       {
         "zip": "911",
-        "name": "竹田鄉"
+        "name": "竹田鄉",
+        "name_en": "Zhutian Township"
       },
       {
         "zip": "912",
-        "name": "內埔鄉"
+        "name": "內埔鄉",
+        "name_en": "Neipu Township"
       },
       {
         "zip": "913",
-        "name": "萬丹鄉"
+        "name": "萬丹鄉",
+        "name_en": "Wandan Township"
       },
       {
         "zip": "920",
-        "name": "潮州鎮"
+        "name": "潮州鎮",
+        "name_en": "Chaozhou Township"
       },
       {
         "zip": "921",
-        "name": "泰武鄉"
+        "name": "泰武鄉",
+        "name_en": "Taiwu Township"
       },
       {
         "zip": "922",
-        "name": "來義鄉"
+        "name": "來義鄉",
+        "name_en": "Laiyi Township"
       },
       {
         "zip": "923",
-        "name": "萬巒鄉"
+        "name": "萬巒鄉",
+        "name_en": "Wanluan Township"
       },
       {
         "zip": "924",
-        "name": "崁頂鄉"
+        "name": "崁頂鄉",
+        "name_en": "Kanding Township"
       },
       {
         "zip": "925",
-        "name": "新埤鄉"
+        "name": "新埤鄉",
+        "name_en": "Xinpi Township"
       },
       {
         "zip": "926",
-        "name": "南州鄉"
+        "name": "南州鄉",
+        "name_en": "Nanzhou Township"
       },
       {
         "zip": "927",
-        "name": "林邊鄉"
+        "name": "林邊鄉",
+        "name_en": "Linbian Township"
       },
       {
         "zip": "928",
-        "name": "東港鎮"
+        "name": "東港鎮",
+        "name_en": "Donggang Township"
       },
       {
         "zip": "929",
-        "name": "琉球鄉"
+        "name": "琉球鄉",
+        "name_en": "Liuqiu Township"
       },
       {
         "zip": "931",
-        "name": "佳冬鄉"
+        "name": "佳冬鄉",
+        "name_en": "Jiadong Township"
       },
       {
         "zip": "932",
-        "name": "新園鄉"
+        "name": "新園鄉",
+        "name_en": "Xinyuan Township"
       },
       {
         "zip": "940",
-        "name": "枋寮鄉"
+        "name": "枋寮鄉",
+        "name_en": "Fangliao Township"
       },
       {
         "zip": "941",
-        "name": "枋山鄉"
+        "name": "枋山鄉",
+        "name_en": "Fangshan Township"
       },
       {
         "zip": "942",
-        "name": "春日鄉"
+        "name": "春日鄉",
+        "name_en": "Chunri Township"
       },
       {
         "zip": "943",
-        "name": "獅子鄉"
+        "name": "獅子鄉",
+        "name_en": "Shizi Township"
       },
       {
         "zip": "944",
-        "name": "車城鄉"
+        "name": "車城鄉",
+        "name_en": "Checheng Township"
       },
       {
         "zip": "945",
-        "name": "牡丹鄉"
+        "name": "牡丹鄉",
+        "name_en": "Mudan Township"
       },
       {
         "zip": "946",
-        "name": "恆春鎮"
+        "name": "恆春鎮",
+        "name_en": "Hengchun Township"
       },
       {
         "zip": "947",
-        "name": "滿州鄉"
+        "name": "滿州鄉",
+        "name_en": "Manzhou Township"
       }
     ]
   },
   {
     "city": "臺東縣",
+    "city_en": "Taitung County",
     "districts": [
       {
         "zip": "950",
-        "name": "臺東市"
+        "name": "臺東市",
+        "name_en": "Taitung City"
       },
       {
         "zip": "951",
-        "name": "綠島鄉"
+        "name": "綠島鄉",
+        "name_en": "Ludao Township"
       },
       {
         "zip": "952",
-        "name": "蘭嶼鄉"
+        "name": "蘭嶼鄉",
+        "name_en": "Lanyu Township"
       },
       {
         "zip": "953",
-        "name": "延平鄉"
+        "name": "延平鄉",
+        "name_en": "Yanping Township"
       },
       {
         "zip": "954",
-        "name": "卑南鄉"
+        "name": "卑南鄉",
+        "name_en": "Beinan Township"
       },
       {
         "zip": "955",
-        "name": "鹿野鄉"
+        "name": "鹿野鄉",
+        "name_en": "Luye Township"
       },
       {
         "zip": "956",
-        "name": "關山鎮"
+        "name": "關山鎮",
+        "name_en": "Guanshan Township"
       },
       {
         "zip": "957",
-        "name": "海端鄉"
+        "name": "海端鄉",
+        "name_en": "Haiduan Township"
       },
       {
         "zip": "958",
-        "name": "池上鄉"
+        "name": "池上鄉",
+        "name_en": "Chishang Township"
       },
       {
         "zip": "959",
-        "name": "東河鄉"
+        "name": "東河鄉",
+        "name_en": "Donghe Township"
       },
       {
         "zip": "961",
-        "name": "成功鎮"
+        "name": "成功鎮",
+        "name_en": "Chenggong Township"
       },
       {
         "zip": "962",
-        "name": "長濱鄉"
+        "name": "長濱鄉",
+        "name_en": "Changbin Township"
       },
       {
         "zip": "963",
-        "name": "太麻里鄉"
+        "name": "太麻里鄉",
+        "name_en": "Taimali Township"
       },
       {
         "zip": "964",
-        "name": "金峰鄉"
+        "name": "金峰鄉",
+        "name_en": "Jinfeng Township"
       },
       {
         "zip": "965",
-        "name": "大武鄉"
+        "name": "大武鄉",
+        "name_en": "Dawu Township"
       },
       {
         "zip": "966",
-        "name": "達仁鄉"
+        "name": "達仁鄉",
+        "name_en": "Daren Township"
       }
     ]
   },
   {
     "city": "花蓮縣",
+    "city_en": "Hualien County",
     "districts": [
       {
         "zip": "970",
-        "name": "花蓮市"
+        "name": "花蓮市",
+        "name_en": "Hualien City"
       },
       {
         "zip": "971",
-        "name": "新城鄉"
+        "name": "新城鄉",
+        "name_en": "Xincheng Township"
       },
       {
         "zip": "972",
-        "name": "秀林鄉"
+        "name": "秀林鄉",
+        "name_en": "Xiulin Township"
       },
       {
         "zip": "973",
-        "name": "吉安鄉"
+        "name": "吉安鄉",
+        "name_en": "Ji’an Township"
       },
       {
         "zip": "974",
-        "name": "壽豐鄉"
+        "name": "壽豐鄉",
+        "name_en": "Shoufeng Township"
       },
       {
         "zip": "975",
-        "name": "鳳林鎮"
+        "name": "鳳林鎮",
+        "name_en": "Fenglin Township"
       },
       {
         "zip": "976",
-        "name": "光復鄉"
+        "name": "光復鄉",
+        "name_en": "Guangfu Township"
       },
       {
         "zip": "977",
-        "name": "豐濱鄉"
+        "name": "豐濱鄉",
+        "name_en": "Fengbin Township"
       },
       {
         "zip": "978",
-        "name": "瑞穗鄉"
+        "name": "瑞穗鄉",
+        "name_en": "Ruisui Township"
       },
       {
         "zip": "979",
-        "name": "萬榮鄉"
+        "name": "萬榮鄉",
+        "name_en": "Wanrong Township"
       },
       {
         "zip": "981",
-        "name": "玉里鎮"
+        "name": "玉里鎮",
+        "name_en": "Yuli Township"
       },
       {
         "zip": "982",
-        "name": "卓溪鄉"
+        "name": "卓溪鄉",
+        "name_en": "Zhuoxi Township"
       },
       {
         "zip": "983",
-        "name": "富里鄉"
+        "name": "富里鄉",
+        "name_en": "Fuli Township"
       }
     ]
   }
