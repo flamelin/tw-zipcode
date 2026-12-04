@@ -11,6 +11,28 @@ CITIES = [
     "臺東縣", "花蓮縣", "金門縣", "連江縣",
 ]
 
+# 離島（依《離島建設條例》第 2 條：與臺灣本島隔離屬我國管轄之島嶼）
+# 實務適用範圍見同條例第 10 條及教育部《離島地區…辦法》：
+# 澎湖縣、金門縣（含烏坵鄉）、連江縣、臺東縣綠島鄉、蘭嶼鄉、屏東縣琉球鄉
+ISLAND_CITIES = {"澎湖縣", "金門縣", "連江縣"}
+ISLAND_DISTRICTS = {
+    ("屏東縣", "琉球鄉"),
+    ("臺東縣", "綠島鄉"),
+    ("臺東縣", "蘭嶼鄉"),
+    # 以下無常住人口，但同樣符合第 2 條定義
+    ("高雄市", "東沙群島"),
+    ("高雄市", "南沙群島"),
+}
+
+
+def is_island(city: str, district: str) -> bool:
+    # 釣魚台在不同資料中寫作「釣魚台／釣魚臺／釣魚臺列嶼」，比照 split_city_district 以「釣魚」比對
+    return (
+        city in ISLAND_CITIES
+        or (city, district) in ISLAND_DISTRICTS
+        or "釣魚" in district
+    )
+
 
 def cell_text(value) -> str:
     """將 Excel 儲存格內容轉成乾淨字串，避免數字欄位變成 100.0。"""
@@ -69,6 +91,7 @@ def convert(xls_path: str = "county_h_10706.xls", json_path: str = "tw-zipcode.j
             "zip": zip_val,
             "name": district,
             "name_en": district_en,
+            "is_island": is_island(city, district),
         })
 
     results = [
@@ -80,7 +103,8 @@ def convert(xls_path: str = "county_h_10706.xls", json_path: str = "tw-zipcode.j
         json.dump(results, f, ensure_ascii=False, indent=2)
 
     total = sum(len(c["districts"]) for c in results)
-    print(f"完成！共 {len(results)} 個縣市、{total} 個鄉鎮市區，已寫入 {json_path}")
+    islands = sum(d["is_island"] for c in results for d in c["districts"])
+    print(f"完成！共 {len(results)} 個縣市、{total} 個鄉鎮市區（離島 {islands} 個），已寫入 {json_path}")
 
 
 if __name__ == "__main__":

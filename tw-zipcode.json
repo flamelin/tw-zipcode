@@ -6,62 +6,74 @@
       {
         "zip": "100",
         "name": "中正區",
-        "name_en": "Zhongzheng Dist."
+        "name_en": "Zhongzheng Dist.",
+        "is_island": false
       },
       {
         "zip": "103",
         "name": "大同區",
-        "name_en": "Datong Dist."
+        "name_en": "Datong Dist.",
+        "is_island": false
       },
       {
         "zip": "104",
         "name": "中山區",
-        "name_en": "Zhongshan Dist."
+        "name_en": "Zhongshan Dist.",
+        "is_island": false
       },
       {
         "zip": "105",
         "name": "松山區",
-        "name_en": "Songshan Dist."
+        "name_en": "Songshan Dist.",
+        "is_island": false
       },
       {
         "zip": "106",
         "name": "大安區",
-        "name_en": "Da’an Dist."
+        "name_en": "Da’an Dist.",
+        "is_island": false
       },
       {
         "zip": "108",
         "name": "萬華區",
-        "name_en": "Wanhua Dist."
+        "name_en": "Wanhua Dist.",
+        "is_island": false
       },
       {
         "zip": "110",
         "name": "信義區",
-        "name_en": "Xinyi Dist."
+        "name_en": "Xinyi Dist.",
+        "is_island": false
       },
       {
         "zip": "111",
         "name": "士林區",
-        "name_en": "Shilin Dist."
+        "name_en": "Shilin Dist.",
+        "is_island": false
       },
       {
         "zip": "112",
         "name": "北投區",
-        "name_en": "Beitou Dist."
+        "name_en": "Beitou Dist.",
+        "is_island": false
       },
       {
         "zip": "114",
         "name": "內湖區",
-        "name_en": "Neihu Dist."
+        "name_en": "Neihu Dist.",
+        "is_island": false
       },
       {
         "zip": "115",
         "name": "南港區",
-        "name_en": "Nangang Dist."
+        "name_en": "Nangang Dist.",
+        "is_island": false
       },
       {
         "zip": "116",
         "name": "文山區",
-        "name_en": "Wenshan Dist."
+        "name_en": "Wenshan Dist.",
+        "is_island": false
       }
     ]
   },
@@ -72,37 +84,44 @@
       {
         "zip": "200",
         "name": "仁愛區",
-        "name_en": "Ren’ai Dist."
+        "name_en": "Ren’ai Dist.",
+        "is_island": false
       },
       {
         "zip": "201",
         "name": "信義區",
-        "name_en": "Xinyi Dist."
+        "name_en": "Xinyi Dist.",
+        "is_island": false
       },
       {
         "zip": "202",
         "name": "中正區",
-        "name_en": "Zhongzheng Dist."
+        "name_en": "Zhongzheng Dist.",
+        "is_island": false
       },
       {
         "zip": "203",
         "name": "中山區",
-        "name_en": "Zhongshan Dist."
+        "name_en": "Zhongshan Dist.",
+        "is_island": false
       },
       {
         "zip": "204",
         "name": "安樂區",
-        "name_en": "Anle Dist."
+        "name_en": "Anle Dist.",
+        "is_island": false
       },
       {
         "zip": "205",
         "name": "暖暖區",
-        "name_en": "Nuannuan Dist."
+        "name_en": "Nuannuan Dist.",
+        "is_island": false
       },
       {
         "zip": "206",
         "name": "七堵區",
-        "name_en": "Qidu Dist."
+        "name_en": "Qidu Dist.",
+        "is_island": false
       }
     ]
   },
@@ -113,147 +132,176 @@
       {
         "zip": "207",
         "name": "萬里區",
-        "name_en": "Wanli Dist."
+        "name_en": "Wanli Dist.",
+        "is_island": false
       },
       {
         "zip": "208",
         "name": "金山區",
-        "name_en": "Jinshan Dist."
+        "name_en": "Jinshan Dist.",
+        "is_island": false
       },
       {
         "zip": "220",
         "name": "板橋區",
-        "name_en": "Banqiao Dist."
+        "name_en": "Banqiao Dist.",
+        "is_island": false
       },
       {
         "zip": "221",
         "name": "汐止區",
-        "name_en": "Xizhi Dist."
+        "name_en": "Xizhi Dist.",
+        "is_island": false
       },
       {
         "zip": "222",
         "name": "深坑區",
-        "name_en": "Shenkeng Dist."
+        "name_en": "Shenkeng Dist.",
+        "is_island": false
       },
       {
         "zip": "223",
         "name": "石碇區",
-        "name_en": "Shiding Dist."
+        "name_en": "Shiding Dist.",
+        "is_island": false
       },
       {
         "zip": "224",
         "name": "瑞芳區",
-        "name_en": "Ruifang Dist."
+        "name_en": "Ruifang Dist.",
+        "is_island": false
       },
       {
         "zip": "226",
         "name": "平溪區",
-        "name_en": "Pingxi Dist."
+        "name_en": "Pingxi Dist.",
+        "is_island": false
       },
       {
         "zip": "227",
         "name": "雙溪區",
-        "name_en": "Shuangxi Dist."
+        "name_en": "Shuangxi Dist.",
+        "is_island": false
       },
       {
         "zip": "228",
         "name": "貢寮區",
-        "name_en": "Gongliao Dist."
+        "name_en": "Gongliao Dist.",
+        "is_island": false
       },
       {
         "zip": "231",
         "name": "新店區",
-        "name_en": "Xindian Dist."
+        "name_en": "Xindian Dist.",
+        "is_island": false
       },
       {
         "zip": "232",
         "name": "坪林區",
-        "name_en": "Pinglin Dist."
+        "name_en": "Pinglin Dist.",
+        "is_island": false
       },
       {
         "zip": "233",
         "name": "烏來區",
-        "name_en": "Wulai Dist."
+        "name_en": "Wulai Dist.",
+        "is_island": false
       },
       {
         "zip": "234",
         "name": "永和區",
-        "name_en": "Yonghe Dist."
+        "name_en": "Yonghe Dist.",
+        "is_island": false
       },
       {
         "zip": "235",
         "name": "中和區",
-        "name_en": "Zhonghe Dist."
+        "name_en": "Zhonghe Dist.",
+        "is_island": false
       },
       {
         "zip": "236",
         "name": "土城區",
-        "name_en": "Tucheng Dist."
+        "name_en": "Tucheng Dist.",
+        "is_island": false
       },
       {
         "zip": "237",
         "name": "三峽區",
-        "name_en": "Sanxia Dist."
+        "name_en": "Sanxia Dist.",
+        "is_island": false
       },
       {
         "zip": "238",
         "name": "樹林區",
-        "name_en": "Shulin Dist."
+        "name_en": "Shulin Dist.",
+        "is_island": false
       },
       {
         "zip": "239",
         "name": "鶯歌區",
-        "name_en": "Yingge Dist."
+        "name_en": "Yingge Dist.",
+        "is_island": false
       },
       {
         "zip": "241",
         "name": "三重區",
-        "name_en": "Sanchong Dist."
+        "name_en": "Sanchong Dist.",
+        "is_island": false
       },
       {
         "zip": "242",
         "name": "新莊區",
-        "name_en": "Xinzhuang Dist."
+        "name_en": "Xinzhuang Dist.",
+        "is_island": false
       },
       {
         "zip": "243",
         "name": "泰山區",
-        "name_en": "Taishan Dist."
+        "name_en": "Taishan Dist.",
+        "is_island": false
       },
       {
         "zip": "244",
         "name": "林口區",
-        "name_en": "Linkou Dist."
+        "name_en": "Linkou Dist.",
+        "is_island": false
       },
       {
         "zip": "247",
         "name": "蘆洲區",
-        "name_en": "Luzhou Dist."
+        "name_en": "Luzhou Dist.",
+        "is_island": false
       },
       {
         "zip": "248",
         "name": "五股區",
-        "name_en": "Wugu Dist."
+        "name_en": "Wugu Dist.",
+        "is_island": false
       },
       {
         "zip": "249",
         "name": "八里區",
-        "name_en": "Bali Dist."
+        "name_en": "Bali Dist.",
+        "is_island": false
       },
       {
         "zip": "251",
         "name": "淡水區",
-        "name_en": "Tamsui Dist."
+        "name_en": "Tamsui Dist.",
+        "is_island": false
       },
       {
         "zip": "252",
         "name": "三芝區",
-        "name_en": "Sanzhi Dist."
+        "name_en": "Sanzhi Dist.",
+        "is_island": false
       },
       {
         "zip": "253",
         "name": "石門區",
-        "name_en": "Shimen Dist."
+        "name_en": "Shimen Dist.",
+        "is_island": false
       }
     ]
   },
@@ -264,22 +312,26 @@
       {
         "zip": "209",
         "name": "南竿鄉",
-        "name_en": "Nangan Township"
+        "name_en": "Nangan Township",
+        "is_island": true
       },
       {
         "zip": "210",
         "name": "北竿鄉",
-        "name_en": "Beigan Township"
+        "name_en": "Beigan Township",
+        "is_island": true
       },
       {
         "zip": "211",
         "name": "莒光鄉",
-        "name_en": "Juguang Township"
+        "name_en": "Juguang Township",
+        "is_island": true
       },
       {
         "zip": "212",
         "name": "東引鄉",
-        "name_en": "Dongyin Township"
+        "name_en": "Dongyin Township",
+        "is_island": true
       }
     ]
   },
@@ -290,67 +342,80 @@
       {
         "zip": "260",
         "name": "宜蘭市",
-        "name_en": "Yilan City"
+        "name_en": "Yilan City",
+        "is_island": false
       },
       {
         "zip": "261",
         "name": "頭城鎮",
-        "name_en": "Toucheng Township"
+        "name_en": "Toucheng Township",
+        "is_island": false
       },
       {
         "zip": "262",
         "name": "礁溪鄉",
-        "name_en": "Jiaoxi Township"
+        "name_en": "Jiaoxi Township",
+        "is_island": false
       },
       {
         "zip": "263",
         "name": "壯圍鄉",
-        "name_en": "Zhuangwei Township"
+        "name_en": "Zhuangwei Township",
+        "is_island": false
       },
       {
         "zip": "264",
         "name": "員山鄉",
-        "name_en": "Yuanshan Township"
+        "name_en": "Yuanshan Township",
+        "is_island": false
       },
       {
         "zip": "265",
         "name": "羅東鎮",
-        "name_en": "Luodong Township"
+        "name_en": "Luodong Township",
+        "is_island": false
       },
       {
         "zip": "266",
         "name": "三星鄉",
-        "name_en": "Sanxing Township"
+        "name_en": "Sanxing Township",
+        "is_island": false
       },
       {
         "zip": "267",
         "name": "大同鄉",
-        "name_en": "Datong Township"
+        "name_en": "Datong Township",
+        "is_island": false
       },
       {
         "zip": "268",
         "name": "五結鄉",
-        "name_en": "Wujie Township"
+        "name_en": "Wujie Township",
+        "is_island": false
       },
       {
         "zip": "269",
         "name": "冬山鄉",
-        "name_en": "Dongshan Township"
+        "name_en": "Dongshan Township",
+        "is_island": false
       },
       {
         "zip": "270",
         "name": "蘇澳鎮",
-        "name_en": "Su’ao Township"
+        "name_en": "Su’ao Township",
+        "is_island": false
       },
       {
         "zip": "272",
         "name": "南澳鄉",
-        "name_en": "Nan’ao Township"
+        "name_en": "Nan’ao Township",
+        "is_island": false
       },
       {
         "zip": "290",
         "name": "釣魚台",
-        "name_en": "Diaoyutai"
+        "name_en": "Diaoyutai",
+        "is_island": true
       }
     ]
   },
@@ -361,17 +426,20 @@
       {
         "zip": "300",
         "name": "東區",
-        "name_en": "East Dist."
+        "name_en": "East Dist.",
+        "is_island": false
       },
       {
         "zip": "300",
         "name": "北區",
-        "name_en": "North Dist."
+        "name_en": "North Dist.",
+        "is_island": false
       },
       {
         "zip": "300",
         "name": "香山區",
-        "name_en": "Xiangshan Dist."
+        "name_en": "Xiangshan Dist.",
+        "is_island": false
       }
     ]
   },
@@ -382,67 +450,80 @@
       {
         "zip": "302",
         "name": "竹北市",
-        "name_en": "Zhubei City"
+        "name_en": "Zhubei City",
+        "is_island": false
       },
       {
         "zip": "303",
         "name": "湖口鄉",
-        "name_en": "Hukou Township"
+        "name_en": "Hukou Township",
+        "is_island": false
       },
       {
         "zip": "304",
         "name": "新豐鄉",
-        "name_en": "Xinfeng Township"
+        "name_en": "Xinfeng Township",
+        "is_island": false
       },
       {
         "zip": "305",
         "name": "新埔鎮",
-        "name_en": "Xinpu Township"
+        "name_en": "Xinpu Township",
+        "is_island": false
       },
       {
         "zip": "306",
         "name": "關西鎮",
-        "name_en": "Guanxi Township"
+        "name_en": "Guanxi Township",
+        "is_island": false
       },
       {
         "zip": "307",
         "name": "芎林鄉",
-        "name_en": "Qionglin Township"
+        "name_en": "Qionglin Township",
+        "is_island": false
       },
       {
         "zip": "308",
         "name": "寶山鄉",
-        "name_en": "Baoshan Township"
+        "name_en": "Baoshan Township",
+        "is_island": false
       },
       {
         "zip": "310",
         "name": "竹東鎮",
-        "name_en": "Zhudong Township"
+        "name_en": "Zhudong Township",
+        "is_island": false
       },
       {
         "zip": "311",
         "name": "五峰鄉",
-        "name_en": "Wufeng Township"
+        "name_en": "Wufeng Township",
+        "is_island": false
       },
       {
         "zip": "312",
         "name": "橫山鄉",
-        "name_en": "Hengshan Township"
+        "name_en": "Hengshan Township",
+        "is_island": false
       },
       {
         "zip": "313",
         "name": "尖石鄉",
-        "name_en": "Jianshi Township"
+        "name_en": "Jianshi Township",
+        "is_island": false
       },
       {
         "zip": "314",
         "name": "北埔鄉",
-        "name_en": "Beipu Township"
+        "name_en": "Beipu Township",
+        "is_island": false
       },
       {
         "zip": "315",
         "name": "峨眉鄉",
-        "name_en": "Emei Township"
+        "name_en": "Emei Township",
+        "is_island": false
       }
     ]
   },
@@ -453,67 +534,80 @@
       {
         "zip": "320",
         "name": "中壢區",
-        "name_en": "Zhongli Dist."
+        "name_en": "Zhongli Dist.",
+        "is_island": false
       },
       {
         "zip": "324",
         "name": "平鎮區",
-        "name_en": "Pingzhen Dist."
+        "name_en": "Pingzhen Dist.",
+        "is_island": false
       },
       {
         "zip": "325",
         "name": "龍潭區",
-        "name_en": "Longtan Dist."
+        "name_en": "Longtan Dist.",
+        "is_island": false
       },
       {
         "zip": "326",
         "name": "楊梅區",
-        "name_en": "Yangmei Dist."
+        "name_en": "Yangmei Dist.",
+        "is_island": false
       },
       {
         "zip": "327",
         "name": "新屋區",
-        "name_en": "Xinwu Dist."
+        "name_en": "Xinwu Dist.",
+        "is_island": false
       },
       {
         "zip": "328",
         "name": "觀音區",
-        "name_en": "Guanyin Dist."
+        "name_en": "Guanyin Dist.",
+        "is_island": false
       },
       {
         "zip": "330",
         "name": "桃園區",
-        "name_en": "Taoyuan Dist."
+        "name_en": "Taoyuan Dist.",
+        "is_island": false
       },
       {
         "zip": "333",
         "name": "龜山區",
-        "name_en": "Guishan Dist."
+        "name_en": "Guishan Dist.",
+        "is_island": false
       },
       {
         "zip": "334",
         "name": "八德區",
-        "name_en": "Bade Dist."
+        "name_en": "Bade Dist.",
+        "is_island": false
       },
       {
         "zip": "335",
         "name": "大溪區",
-        "name_en": "Daxi Dist."
+        "name_en": "Daxi Dist.",
+        "is_island": false
       },
       {
         "zip": "336",
         "name": "復興區",
-        "name_en": "Fuxing Dist."
+        "name_en": "Fuxing Dist.",
+        "is_island": false
       },
       {
         "zip": "337",
         "name": "大園區",
-        "name_en": "Dayuan Dist."
+        "name_en": "Dayuan Dist.",
+        "is_island": false
       },
       {
         "zip": "338",
         "name": "蘆竹區",
-        "name_en": "Luzhu Dist."
+        "name_en": "Luzhu Dist.",
+        "is_island": false
       }
     ]
   },
@@ -524,92 +618,110 @@
       {
         "zip": "350",
         "name": "竹南鎮",
-        "name_en": "Zhunan Township"
+        "name_en": "Zhunan Township",
+        "is_island": false
       },
       {
         "zip": "351",
         "name": "頭份市",
-        "name_en": "Toufen City"
+        "name_en": "Toufen City",
+        "is_island": false
       },
       {
         "zip": "352",
         "name": "三灣鄉",
-        "name_en": "Sanwan Township"
+        "name_en": "Sanwan Township",
+        "is_island": false
       },
       {
         "zip": "353",
         "name": "南庄鄉",
-        "name_en": "Nanzhuang Township"
+        "name_en": "Nanzhuang Township",
+        "is_island": false
       },
       {
         "zip": "354",
         "name": "獅潭鄉",
-        "name_en": "Shitan Township"
+        "name_en": "Shitan Township",
+        "is_island": false
       },
       {
         "zip": "356",
         "name": "後龍鎮",
-        "name_en": "Houlong Township"
+        "name_en": "Houlong Township",
+        "is_island": false
       },
       {
         "zip": "357",
         "name": "通霄鎮",
-        "name_en": "Tongxiao Township"
+        "name_en": "Tongxiao Township",
+        "is_island": false
       },
       {
         "zip": "358",
         "name": "苑裡鎮",
-        "name_en": "Yuanli Township"
+        "name_en": "Yuanli Township",
+        "is_island": false
       },
       {
         "zip": "360",
         "name": "苗栗市",
-        "name_en": "Miaoli City"
+        "name_en": "Miaoli City",
+        "is_island": false
       },
       {
         "zip": "361",
         "name": "造橋鄉",
-        "name_en": "Zaoqiao Township"
+        "name_en": "Zaoqiao Township",
+        "is_island": false
       },
       {
         "zip": "362",
         "name": "頭屋鄉",
-        "name_en": "Touwu Township"
+        "name_en": "Touwu Township",
+        "is_island": false
       },
       {
         "zip": "363",
         "name": "公館鄉",
-        "name_en": "Gongguan Township"
+        "name_en": "Gongguan Township",
+        "is_island": false
       },
       {
         "zip": "364",
         "name": "大湖鄉",
-        "name_en": "Dahu Township"
+        "name_en": "Dahu Township",
+        "is_island": false
       },
       {
         "zip": "365",
         "name": "泰安鄉",
-        "name_en": "Tai’an Township"
+        "name_en": "Tai’an Township",
+        "is_island": false
       },
       {
         "zip": "366",
         "name": "銅鑼鄉",
-        "name_en": "Tongluo Township"
+        "name_en": "Tongluo Township",
+        "is_island": false
       },
       {
         "zip": "367",
         "name": "三義鄉",
-        "name_en": "Sanyi Township"
+        "name_en": "Sanyi Township",
+        "is_island": false
       },
       {
         "zip": "368",
         "name": "西湖鄉",
-        "name_en": "Xihu Township"
+        "name_en": "Xihu Township",
+        "is_island": false
       },
       {
         "zip": "369",
         "name": "卓蘭鎮",
-        "name_en": "Zhuolan Township"
+        "name_en": "Zhuolan Township",
+        "is_island": false
       }
     ]
   },
@@ -620,147 +732,176 @@
       {
         "zip": "400",
         "name": "中區",
-        "name_en": "Central Dist."
+        "name_en": "Central Dist.",
+        "is_island": false
       },
       {
         "zip": "401",
         "name": "東區",
-        "name_en": "East Dist."
+        "name_en": "East Dist.",
+        "is_island": false
       },
       {
         "zip": "402",
         "name": "南區",
-        "name_en": "South Dist."
+        "name_en": "South Dist.",
+        "is_island": false
       },
       {
         "zip": "403",
         "name": "西區",
-        "name_en": "West Dist."
+        "name_en": "West Dist.",
+        "is_island": false
       },
       {
         "zip": "404",
         "name": "北區",
-        "name_en": "North Dist."
+        "name_en": "North Dist.",
+        "is_island": false
       },
       {
         "zip": "406",
         "name": "北屯區",
-        "name_en": "Beitun Dist."
+        "name_en": "Beitun Dist.",
+        "is_island": false
       },
       {
         "zip": "407",
         "name": "西屯區",
-        "name_en": "Xitun Dist."
+        "name_en": "Xitun Dist.",
+        "is_island": false
       },
       {
         "zip": "408",
         "name": "南屯區",
-        "name_en": "Nantun Dist."
+        "name_en": "Nantun Dist.",
+        "is_island": false
       },
       {
         "zip": "411",
         "name": "太平區",
-        "name_en": "Taiping Dist."
+        "name_en": "Taiping Dist.",
+        "is_island": false
       },
       {
         "zip": "412",
         "name": "大里區",
-        "name_en": "Dali Dist."
+        "name_en": "Dali Dist.",
+        "is_island": false
       },
       {
         "zip": "413",
         "name": "霧峰區",
-        "name_en": "Wufeng Dist."
+        "name_en": "Wufeng Dist.",
+        "is_island": false
       },
       {
         "zip": "414",
         "name": "烏日區",
-        "name_en": "Wuri Dist."
+        "name_en": "Wuri Dist.",
+        "is_island": false
       },
       {
         "zip": "420",
         "name": "豐原區",
-        "name_en": "Fengyuan Dist."
+        "name_en": "Fengyuan Dist.",
+        "is_island": false
       },
       {
         "zip": "421",
         "name": "后里區",
-        "name_en": "Houli Dist."
+        "name_en": "Houli Dist.",
+        "is_island": false
       },
       {
         "zip": "422",
         "name": "石岡區",
-        "name_en": "Shigang Dist."
+        "name_en": "Shigang Dist.",
+        "is_island": false
       },
       {
         "zip": "423",
         "name": "東勢區",
-        "name_en": "Dongshi Dist."
+        "name_en": "Dongshi Dist.",
+        "is_island": false
       },
       {
         "zip": "424",
         "name": "和平區",
-        "name_en": "Heping Dist."
+        "name_en": "Heping Dist.",
+        "is_island": false
       },
       {
         "zip": "426",
         "name": "新社區",
-        "name_en": "Xinshe Dist."
+        "name_en": "Xinshe Dist.",
+        "is_island": false
       },
       {
         "zip": "427",
         "name": "潭子區",
-        "name_en": "Tanzi Dist."
+        "name_en": "Tanzi Dist.",
+        "is_island": false
       },
       {
         "zip": "428",
         "name": "大雅區",
-        "name_en": "Daya Dist."
+        "name_en": "Daya Dist.",
+        "is_island": false
       },
       {
         "zip": "429",
         "name": "神岡區",
-        "name_en": "Shengang Dist."
+        "name_en": "Shengang Dist.",
+        "is_island": false
       },
       {
         "zip": "432",
         "name": "大肚區",
-        "name_en": "Dadu Dist."
+        "name_en": "Dadu Dist.",
+        "is_island": false
       },
       {
         "zip": "433",
         "name": "沙鹿區",
-        "name_en": "Shalu Dist."
+        "name_en": "Shalu Dist.",
+        "is_island": false
       },
       {
         "zip": "434",
         "name": "龍井區",
-        "name_en": "Longjing Dist."
+        "name_en": "Longjing Dist.",
+        "is_island": false
       },
       {
         "zip": "435",
         "name": "梧棲區",
-        "name_en": "Wuqi Dist."
+        "name_en": "Wuqi Dist.",
+        "is_island": false
       },
       {
         "zip": "436",
         "name": "清水區",
-        "name_en": "Qingshui Dist."
+        "name_en": "Qingshui Dist.",
+        "is_island": false
       },
       {
         "zip": "437",
         "name": "大甲區",
-        "name_en": "Dajia Dist."
+        "name_en": "Dajia Dist.",
+        "is_island": false
       },
       {
         "zip": "438",
         "name": "外埔區",
-        "name_en": "Waipu Dist."
+        "name_en": "Waipu Dist.",
+        "is_island": false
       },
       {
         "zip": "439",
         "name": "大安區",
-        "name_en": "Da’an Dist."
+        "name_en": "Da’an Dist.",
+        "is_island": false
       }
     ]
   },
@@ -771,132 +912,158 @@
       {
         "zip": "500",
         "name": "彰化市",
-        "name_en": "Changhua City"
+        "name_en": "Changhua City",
+        "is_island": false
       },
       {
         "zip": "502",
         "name": "芬園鄉",
-        "name_en": "Fenyuan Township"
+        "name_en": "Fenyuan Township",
+        "is_island": false
       },
       {
         "zip": "503",
         "name": "花壇鄉",
-        "name_en": "Huatan Township"
+        "name_en": "Huatan Township",
+        "is_island": false
       },
       {
         "zip": "504",
         "name": "秀水鄉",
-        "name_en": "Xiushui Township"
+        "name_en": "Xiushui Township",
+        "is_island": false
       },
       {
         "zip": "505",
         "name": "鹿港鎮",
-        "name_en": "Lukang Township"
+        "name_en": "Lukang Township",
+        "is_island": false
       },
       {
         "zip": "506",
         "name": "福興鄉",
-        "name_en": "Fuxing Township"
+        "name_en": "Fuxing Township",
+        "is_island": false
       },
       {
         "zip": "507",
         "name": "線西鄉",
-        "name_en": "Xianxi Township"
+        "name_en": "Xianxi Township",
+        "is_island": false
       },
       {
         "zip": "508",
         "name": "和美鎮",
-        "name_en": "Hemei Township"
+        "name_en": "Hemei Township",
+        "is_island": false
       },
       {
         "zip": "509",
         "name": "伸港鄉",
-        "name_en": "Shengang Township"
+        "name_en": "Shengang Township",
+        "is_island": false
       },
       {
         "zip": "510",
         "name": "員林市",
-        "name_en": "Yuanlin City"
+        "name_en": "Yuanlin City",
+        "is_island": false
       },
       {
         "zip": "511",
         "name": "社頭鄉",
-        "name_en": "Shetou Township"
+        "name_en": "Shetou Township",
+        "is_island": false
       },
       {
         "zip": "512",
         "name": "永靖鄉",
-        "name_en": "Yongjing Township"
+        "name_en": "Yongjing Township",
+        "is_island": false
       },
       {
         "zip": "513",
         "name": "埔心鄉",
-        "name_en": "Puxin Township"
+        "name_en": "Puxin Township",
+        "is_island": false
       },
       {
         "zip": "514",
         "name": "溪湖鎮",
-        "name_en": "Xihu Township"
+        "name_en": "Xihu Township",
+        "is_island": false
       },
       {
         "zip": "515",
         "name": "大村鄉",
-        "name_en": "Dacun Township"
+        "name_en": "Dacun Township",
+        "is_island": false
       },
       {
         "zip": "516",
         "name": "埔鹽鄉",
-        "name_en": "Puyan Township"
+        "name_en": "Puyan Township",
+        "is_island": false
       },
       {
         "zip": "520",
         "name": "田中鎮",
-        "name_en": "Tianzhong Township"
+        "name_en": "Tianzhong Township",
+        "is_island": false
       },
       {
         "zip": "521",
         "name": "北斗鎮",
-        "name_en": "Beidou Township"
+        "name_en": "Beidou Township",
+        "is_island": false
       },
       {
         "zip": "522",
         "name": "田尾鄉",
-        "name_en": "Tianwei Township"
+        "name_en": "Tianwei Township",
+        "is_island": false
       },
       {
         "zip": "523",
         "name": "埤頭鄉",
-        "name_en": "Pitou Township"
+        "name_en": "Pitou Township",
+        "is_island": false
       },
       {
         "zip": "524",
         "name": "溪州鄉",
-        "name_en": "Xizhou Township"
+        "name_en": "Xizhou Township",
+        "is_island": false
       },
       {
         "zip": "525",
         "name": "竹塘鄉",
-        "name_en": "Zhutang Township"
+        "name_en": "Zhutang Township",
+        "is_island": false
       },
       {
         "zip": "526",
         "name": "二林鎮",
-        "name_en": "Erlin Township"
+        "name_en": "Erlin Township",
+        "is_island": false
       },
       {
         "zip": "527",
         "name": "大城鄉",
-        "name_en": "Dacheng Township"
+        "name_en": "Dacheng Township",
+        "is_island": false
       },
       {
         "zip": "528",
         "name": "芳苑鄉",
-        "name_en": "Fangyuan Township"
+        "name_en": "Fangyuan Township",
+        "is_island": false
       },
       {
         "zip": "530",
         "name": "二水鄉",
-        "name_en": "Ershui Township"
+        "name_en": "Ershui Township",
+        "is_island": false
       }
     ]
   },
@@ -907,67 +1074,80 @@
       {
         "zip": "540",
         "name": "南投市",
-        "name_en": "Nantou City"
+        "name_en": "Nantou City",
+        "is_island": false
       },
       {
         "zip": "541",
         "name": "中寮鄉",
-        "name_en": "Zhongliao Township"
+        "name_en": "Zhongliao Township",
+        "is_island": false
       },
       {
         "zip": "542",
         "name": "草屯鎮",
-        "name_en": "Caotun Township"
+        "name_en": "Caotun Township",
+        "is_island": false
       },
       {
         "zip": "544",
         "name": "國姓鄉",
-        "name_en": "Guoxing Township"
+        "name_en": "Guoxing Township",
+        "is_island": false
       },
       {
         "zip": "545",
         "name": "埔里鎮",
-        "name_en": "Puli Township"
+        "name_en": "Puli Township",
+        "is_island": false
       },
       {
         "zip": "546",
         "name": "仁愛鄉",
-        "name_en": "Ren’ai Township"
+        "name_en": "Ren’ai Township",
+        "is_island": false
       },
       {
         "zip": "551",
         "name": "名間鄉",
-        "name_en": "Mingjian Township"
+        "name_en": "Mingjian Township",
+        "is_island": false
       },
       {
         "zip": "552",
         "name": "集集鎮",
-        "name_en": "Jiji Township"
+        "name_en": "Jiji Township",
+        "is_island": false
       },
       {
         "zip": "553",
         "name": "水里鄉",
-        "name_en": "Shuili Township"
+        "name_en": "Shuili Township",
+        "is_island": false
       },
       {
         "zip": "555",
         "name": "魚池鄉",
-        "name_en": "Yuchi Township"
+        "name_en": "Yuchi Township",
+        "is_island": false
       },
       {
         "zip": "556",
         "name": "信義鄉",
-        "name_en": "Xinyi Township"
+        "name_en": "Xinyi Township",
+        "is_island": false
       },
       {
         "zip": "557",
         "name": "竹山鎮",
-        "name_en": "Zhushan Township"
+        "name_en": "Zhushan Township",
+        "is_island": false
       },
       {
         "zip": "558",
         "name": "鹿谷鄉",
-        "name_en": "Lugu Township"
+        "name_en": "Lugu Township",
+        "is_island": false
       }
     ]
   },
@@ -978,12 +1158,14 @@
       {
         "zip": "600",
         "name": "東區",
-        "name_en": "East Dist."
+        "name_en": "East Dist.",
+        "is_island": false
       },
       {
         "zip": "600",
         "name": "西區",
-        "name_en": "West Dist."
+        "name_en": "West Dist.",
+        "is_island": false
       }
     ]
   },
@@ -994,92 +1176,110 @@
       {
         "zip": "602",
         "name": "番路鄉",
-        "name_en": "Fanlu Township"
+        "name_en": "Fanlu Township",
+        "is_island": false
       },
       {
         "zip": "603",
         "name": "梅山鄉",
-        "name_en": "Meishan Township"
+        "name_en": "Meishan Township",
+        "is_island": false
       },
       {
         "zip": "604",
         "name": "竹崎鄉",
-        "name_en": "Zhuqi Township"
+        "name_en": "Zhuqi Township",
+        "is_island": false
       },
       {
         "zip": "605",
         "name": "阿里山鄉",
-        "name_en": "Alishan Township"
+        "name_en": "Alishan Township",
+        "is_island": false
       },
       {
         "zip": "606",
         "name": "中埔鄉",
-        "name_en": "Zhongpu Township"
+        "name_en": "Zhongpu Township",
+        "is_island": false
       },
       {
         "zip": "607",
         "name": "大埔鄉",
-        "name_en": "Dapu Township"
+        "name_en": "Dapu Township",
+        "is_island": false
       },
       {
         "zip": "608",
         "name": "水上鄉",
-        "name_en": "Shuishang Township"
+        "name_en": "Shuishang Township",
+        "is_island": false
       },
       {
         "zip": "611",
         "name": "鹿草鄉",
-        "name_en": "Lucao Township"
+        "name_en": "Lucao Township",
+        "is_island": false
       },
       {
         "zip": "612",
         "name": "太保市",
-        "name_en": "Taibao City"
+        "name_en": "Taibao City",
+        "is_island": false
       },
       {
         "zip": "613",
         "name": "朴子市",
-        "name_en": "Puzi City"
+        "name_en": "Puzi City",
+        "is_island": false
       },
       {
         "zip": "614",
         "name": "東石鄉",
-        "name_en": "Dongshi Township"
+        "name_en": "Dongshi Township",
+        "is_island": false
       },
       {
         "zip": "615",
         "name": "六腳鄉",
-        "name_en": "Liujiao Township"
+        "name_en": "Liujiao Township",
+        "is_island": false
       },
       {
         "zip": "616",
         "name": "新港鄉",
-        "name_en": "Xingang Township"
+        "name_en": "Xingang Township",
+        "is_island": false
       },
       {
         "zip": "621",
         "name": "民雄鄉",
-        "name_en": "Minxiong Township"
+        "name_en": "Minxiong Township",
+        "is_island": false
       },
       {
         "zip": "622",
         "name": "大林鎮",
-        "name_en": "Dalin Township"
+        "name_en": "Dalin Township",
+        "is_island": false
       },
       {
         "zip": "623",
         "name": "溪口鄉",
-        "name_en": "Xikou Township"
+        "name_en": "Xikou Township",
+        "is_island": false
       },
       {
         "zip": "624",
         "name": "義竹鄉",
-        "name_en": "Yizhu Township"
+        "name_en": "Yizhu Township",
+        "is_island": false
       },
       {
         "zip": "625",
         "name": "布袋鎮",
-        "name_en": "Budai Township"
+        "name_en": "Budai Township",
+        "is_island": false
       }
     ]
   },
@@ -1090,102 +1290,122 @@
       {
         "zip": "630",
         "name": "斗南鎮",
-        "name_en": "Dounan Township"
+        "name_en": "Dounan Township",
+        "is_island": false
       },
       {
         "zip": "631",
         "name": "大埤鄉",
-        "name_en": "Dapi Township"
+        "name_en": "Dapi Township",
+        "is_island": false
       },
       {
         "zip": "632",
         "name": "虎尾鎮",
-        "name_en": "Huwei Township"
+        "name_en": "Huwei Township",
+        "is_island": false
       },
       {
         "zip": "633",
         "name": "土庫鎮",
-        "name_en": "Tuku Township"
+        "name_en": "Tuku Township",
+        "is_island": false
       },
       {
         "zip": "634",
         "name": "褒忠鄉",
-        "name_en": "Baozhong Township"
+        "name_en": "Baozhong Township",
+        "is_island": false
       },
       {
         "zip": "635",
         "name": "東勢鄉",
-        "name_en": "Dongshi Township"
+        "name_en": "Dongshi Township",
+        "is_island": false
       },
       {
         "zip": "636",
         "name": "臺西鄉",
-        "name_en": "Taixi Township"
+        "name_en": "Taixi Township",
+        "is_island": false
       },
       {
         "zip": "637",
         "name": "崙背鄉",
-        "name_en": "Lunbei Township"
+        "name_en": "Lunbei Township",
+        "is_island": false
       },
       {
         "zip": "638",
         "name": "麥寮鄉",
-        "name_en": "Mailiao Township"
+        "name_en": "Mailiao Township",
+        "is_island": false
       },
       {
         "zip": "640",
         "name": "斗六市",
-        "name_en": "Douliu City"
+        "name_en": "Douliu City",
+        "is_island": false
       },
       {
         "zip": "643",
         "name": "林內鄉",
-        "name_en": "Linnei Township"
+        "name_en": "Linnei Township",
+        "is_island": false
       },
       {
         "zip": "646",
         "name": "古坑鄉",
-        "name_en": "Gukeng Township"
+        "name_en": "Gukeng Township",
+        "is_island": false
       },
       {
         "zip": "647",
         "name": "莿桐鄉",
-        "name_en": "Citong Township"
+        "name_en": "Citong Township",
+        "is_island": false
       },
       {
         "zip": "648",
         "name": "西螺鎮",
-        "name_en": "Xiluo Township"
+        "name_en": "Xiluo Township",
+        "is_island": false
       },
       {
         "zip": "649",
         "name": "二崙鄉",
-        "name_en": "Erlun Township"
+        "name_en": "Erlun Township",
+        "is_island": false
       },
       {
         "zip": "651",
         "name": "北港鎮",
-        "name_en": "Beigang Township"
+        "name_en": "Beigang Township",
+        "is_island": false
       },
       {
         "zip": "652",
         "name": "水林鄉",
-        "name_en": "Shuilin Township"
+        "name_en": "Shuilin Township",
+        "is_island": false
       },
       {
         "zip": "653",
         "name": "口湖鄉",
-        "name_en": "Kouhu Township"
+        "name_en": "Kouhu Township",
+        "is_island": false
       },
       {
         "zip": "654",
         "name": "四湖鄉",
-        "name_en": "Sihu Township"
+        "name_en": "Sihu Township",
+        "is_island": false
       },
       {
         "zip": "655",
         "name": "元長鄉",
-        "name_en": "Yuanzhang Township"
+        "name_en": "Yuanzhang Township",
+        "is_island": false
       }
     ]
   },
@@ -1196,187 +1416,224 @@
       {
         "zip": "700",
         "name": "中西區",
-        "name_en": "West Central Dist."
+        "name_en": "West Central Dist.",
+        "is_island": false
       },
       {
         "zip": "701",
         "name": "東區",
-        "name_en": "East Dist."
+        "name_en": "East Dist.",
+        "is_island": false
       },
       {
         "zip": "702",
         "name": "南區",
-        "name_en": "South Dist."
+        "name_en": "South Dist.",
+        "is_island": false
       },
       {
         "zip": "704",
         "name": "北區",
-        "name_en": "North Dist."
+        "name_en": "North Dist.",
+        "is_island": false
       },
       {
         "zip": "708",
         "name": "安平區",
-        "name_en": "Anping Dist."
+        "name_en": "Anping Dist.",
+        "is_island": false
       },
       {
         "zip": "709",
         "name": "安南區",
-        "name_en": "Annan Dist."
+        "name_en": "Annan Dist.",
+        "is_island": false
       },
       {
         "zip": "710",
         "name": "永康區",
-        "name_en": "Yongkang Dist."
+        "name_en": "Yongkang Dist.",
+        "is_island": false
       },
       {
         "zip": "711",
         "name": "歸仁區",
-        "name_en": "Guiren Dist."
+        "name_en": "Guiren Dist.",
+        "is_island": false
       },
       {
         "zip": "712",
         "name": "新化區",
-        "name_en": "Xinhua Dist."
+        "name_en": "Xinhua Dist.",
+        "is_island": false
       },
       {
         "zip": "713",
         "name": "左鎮區",
-        "name_en": "Zuozhen Dist."
+        "name_en": "Zuozhen Dist.",
+        "is_island": false
       },
       {
         "zip": "714",
         "name": "玉井區",
-        "name_en": "Yujing Dist."
+        "name_en": "Yujing Dist.",
+        "is_island": false
       },
       {
         "zip": "715",
         "name": "楠西區",
-        "name_en": "Nanxi Dist."
+        "name_en": "Nanxi Dist.",
+        "is_island": false
       },
       {
         "zip": "716",
         "name": "南化區",
-        "name_en": "Nanhua Dist."
+        "name_en": "Nanhua Dist.",
+        "is_island": false
       },
       {
         "zip": "717",
         "name": "仁德區",
-        "name_en": "Rende Dist."
+        "name_en": "Rende Dist.",
+        "is_island": false
       },
       {
         "zip": "718",
         "name": "關廟區",
-        "name_en": "Guanmiao Dist."
+        "name_en": "Guanmiao Dist.",
+        "is_island": false
       },
       {
         "zip": "719",
         "name": "龍崎區",
-        "name_en": "Longqi Dist."
+        "name_en": "Longqi Dist.",
+        "is_island": false
       },
       {
         "zip": "720",
         "name": "官田區",
-        "name_en": "Guantian Dist."
+        "name_en": "Guantian Dist.",
+        "is_island": false
       },
       {
         "zip": "721",
         "name": "麻豆區",
-        "name_en": "Madou Dist."
+        "name_en": "Madou Dist.",
+        "is_island": false
       },
       {
         "zip": "722",
         "name": "佳里區",
-        "name_en": "Jiali Dist."
+        "name_en": "Jiali Dist.",
+        "is_island": false
       },
       {
         "zip": "723",
         "name": "西港區",
-        "name_en": "Xigang Dist."
+        "name_en": "Xigang Dist.",
+        "is_island": false
       },
       {
         "zip": "724",
         "name": "七股區",
-        "name_en": "Qigu Dist."
+        "name_en": "Qigu Dist.",
+        "is_island": false
       },
       {
         "zip": "725",
         "name": "將軍區",
-        "name_en": "Jiangjun Dist."
+        "name_en": "Jiangjun Dist.",
+        "is_island": false
       },
       {
         "zip": "726",
         "name": "學甲區",
-        "name_en": "Xuejia Dist."
+        "name_en": "Xuejia Dist.",
+        "is_island": false
       },
       {
         "zip": "727",
         "name": "北門區",
-        "name_en": "Beimen Dist."
+        "name_en": "Beimen Dist.",
+        "is_island": false
       },
       {
         "zip": "730",
         "name": "新營區",
-        "name_en": "Xinying Dist."
+        "name_en": "Xinying Dist.",
+        "is_island": false
       },
       {
         "zip": "731",
         "name": "後壁區",
-        "name_en": "Houbi Dist."
+        "name_en": "Houbi Dist.",
+        "is_island": false
       },
       {
         "zip": "732",
         "name": "白河區",
-        "name_en": "Baihe Dist."
+        "name_en": "Baihe Dist.",
+        "is_island": false
       },
       {
         "zip": "733",
         "name": "東山區",
-        "name_en": "Dongshan Dist."
+        "name_en": "Dongshan Dist.",
+        "is_island": false
       },
       {
         "zip": "734",
         "name": "六甲區",
-        "name_en": "Liujia Dist."
+        "name_en": "Liujia Dist.",
+        "is_island": false
       },
       {
         "zip": "735",
         "name": "下營區",
-        "name_en": "Xiaying Dist."
+        "name_en": "Xiaying Dist.",
+        "is_island": false
       },
       {
         "zip": "736",
         "name": "柳營區",
-        "name_en": "Liuying Dist."
+        "name_en": "Liuying Dist.",
+        "is_island": false
       },
       {
         "zip": "737",
         "name": "鹽水區",
-        "name_en": "Yanshui Dist."
+        "name_en": "Yanshui Dist.",
+        "is_island": false
       },
       {
         "zip": "741",
         "name": "善化區",
-        "name_en": "Shanhua Dist."
+        "name_en": "Shanhua Dist.",
+        "is_island": false
       },
       {
         "zip": "742",
         "name": "大內區",
-        "name_en": "Danei Dist."
+        "name_en": "Danei Dist.",
+        "is_island": false
       },
       {
         "zip": "743",
         "name": "山上區",
-        "name_en": "Shanshang Dist."
+        "name_en": "Shanshang Dist.",
+        "is_island": false
       },
       {
         "zip": "744",
         "name": "新市區",
-        "name_en": "Xinshi Dist."
+        "name_en": "Xinshi Dist.",
+        "is_island": false
       },
       {
         "zip": "745",
         "name": "安定區",
-        "name_en": "Anding Dist."
+        "name_en": "Anding Dist.",
+        "is_island": false
       }
     ]
   },
@@ -1387,202 +1644,242 @@
       {
         "zip": "800",
         "name": "新興區",
-        "name_en": "Xinxing Dist."
+        "name_en": "Xinxing Dist.",
+        "is_island": false
       },
       {
         "zip": "801",
         "name": "前金區",
-        "name_en": "Qianjin Dist."
+        "name_en": "Qianjin Dist.",
+        "is_island": false
       },
       {
         "zip": "802",
         "name": "苓雅區",
-        "name_en": "Lingya Dist."
+        "name_en": "Lingya Dist.",
+        "is_island": false
       },
       {
         "zip": "803",
         "name": "鹽埕區",
-        "name_en": "Yancheng Dist."
+        "name_en": "Yancheng Dist.",
+        "is_island": false
       },
       {
         "zip": "804",
         "name": "鼓山區",
-        "name_en": "Gushan Dist."
+        "name_en": "Gushan Dist.",
+        "is_island": false
       },
       {
         "zip": "805",
         "name": "旗津區",
-        "name_en": "Qijin Dist."
+        "name_en": "Qijin Dist.",
+        "is_island": false
       },
       {
         "zip": "806",
         "name": "前鎮區",
-        "name_en": "Qianzhen Dist."
+        "name_en": "Qianzhen Dist.",
+        "is_island": false
       },
       {
         "zip": "807",
         "name": "三民區",
-        "name_en": "Sanmin Dist."
+        "name_en": "Sanmin Dist.",
+        "is_island": false
       },
       {
         "zip": "811",
         "name": "楠梓區",
-        "name_en": "Nanzi Dist."
+        "name_en": "Nanzi Dist.",
+        "is_island": false
       },
       {
         "zip": "812",
         "name": "小港區",
-        "name_en": "Xiaogang Dist."
+        "name_en": "Xiaogang Dist.",
+        "is_island": false
       },
       {
         "zip": "813",
         "name": "左營區",
-        "name_en": "Zuoying Dist."
+        "name_en": "Zuoying Dist.",
+        "is_island": false
       },
       {
         "zip": "814",
         "name": "仁武區",
-        "name_en": "Renwu Dist."
+        "name_en": "Renwu Dist.",
+        "is_island": false
       },
       {
         "zip": "815",
         "name": "大社區",
-        "name_en": "Dashe Dist."
+        "name_en": "Dashe Dist.",
+        "is_island": false
       },
       {
         "zip": "817",
         "name": "東沙群島",
-        "name_en": "Dongsha Islands"
+        "name_en": "Dongsha Islands",
+        "is_island": true
       },
       {
         "zip": "819",
         "name": "南沙群島",
-        "name_en": "Nansha Islands"
+        "name_en": "Nansha Islands",
+        "is_island": true
       },
       {
         "zip": "820",
         "name": "岡山區",
-        "name_en": "Gangshan Dist."
+        "name_en": "Gangshan Dist.",
+        "is_island": false
       },
       {
         "zip": "821",
         "name": "路竹區",
-        "name_en": "Luzhu Dist."
+        "name_en": "Luzhu Dist.",
+        "is_island": false
       },
       {
         "zip": "822",
         "name": "阿蓮區",
-        "name_en": "Alian Dist."
+        "name_en": "Alian Dist.",
+        "is_island": false
       },
       {
         "zip": "823",
         "name": "田寮區",
-        "name_en": "Tianliao Dist."
+        "name_en": "Tianliao Dist.",
+        "is_island": false
       },
       {
         "zip": "824",
         "name": "燕巢區",
-        "name_en": "Yanchao Dist."
+        "name_en": "Yanchao Dist.",
+        "is_island": false
       },
       {
         "zip": "825",
         "name": "橋頭區",
-        "name_en": "Qiaotou Dist."
+        "name_en": "Qiaotou Dist.",
+        "is_island": false
       },
       {
         "zip": "826",
         "name": "梓官區",
-        "name_en": "Ziguan Dist."
+        "name_en": "Ziguan Dist.",
+        "is_island": false
       },
       {
         "zip": "827",
         "name": "彌陀區",
-        "name_en": "Mituo Dist."
+        "name_en": "Mituo Dist.",
+        "is_island": false
       },
       {
         "zip": "828",
         "name": "永安區",
-        "name_en": "Yong’an Dist."
+        "name_en": "Yong’an Dist.",
+        "is_island": false
       },
       {
         "zip": "829",
         "name": "湖內區",
-        "name_en": "Hunei Dist."
+        "name_en": "Hunei Dist.",
+        "is_island": false
       },
       {
         "zip": "830",
         "name": "鳳山區",
-        "name_en": "Fengshan Dist."
+        "name_en": "Fengshan Dist.",
+        "is_island": false
       },
       {
         "zip": "831",
         "name": "大寮區",
-        "name_en": "Daliao Dist."
+        "name_en": "Daliao Dist.",
+        "is_island": false
       },
       {
         "zip": "832",
         "name": "林園區",
-        "name_en": "Linyuan Dist."
+        "name_en": "Linyuan Dist.",
+        "is_island": false
       },
       {
         "zip": "833",
         "name": "鳥松區",
-        "name_en": "Niaosong Dist."
+        "name_en": "Niaosong Dist.",
+        "is_island": false
       },
       {
         "zip": "840",
         "name": "大樹區",
-        "name_en": "Dashu Dist."
+        "name_en": "Dashu Dist.",
+        "is_island": false
       },
       {
         "zip": "842",
         "name": "旗山區",
-        "name_en": "Qishan Dist."
+        "name_en": "Qishan Dist.",
+        "is_island": false
       },
       {
         "zip": "843",
         "name": "美濃區",
-        "name_en": "Meinong Dist."
+        "name_en": "Meinong Dist.",
+        "is_island": false
       },
       {
         "zip": "844",
         "name": "六龜區",
-        "name_en": "Liugui Dist."
+        "name_en": "Liugui Dist.",
+        "is_island": false
       },
       {
         "zip": "845",
         "name": "內門區",
-        "name_en": "Neimen Dist."
+        "name_en": "Neimen Dist.",
+        "is_island": false
       },
       {
         "zip": "846",
         "name": "杉林區",
-        "name_en": "Shanlin Dist."
+        "name_en": "Shanlin Dist.",
+        "is_island": false
       },
       {
         "zip": "847",
         "name": "甲仙區",
-        "name_en": "Jiaxian Dist."
+        "name_en": "Jiaxian Dist.",
+        "is_island": false
       },
       {
         "zip": "848",
         "name": "桃源區",
-        "name_en": "Taoyuan Dist."
+        "name_en": "Taoyuan Dist.",
+        "is_island": false
       },
       {
         "zip": "849",
         "name": "那瑪夏區",
-        "name_en": "Namaxia Dist."
+        "name_en": "Namaxia Dist.",
+        "is_island": false
       },
       {
         "zip": "851",
         "name": "茂林區",
-        "name_en": "Maolin Dist."
+        "name_en": "Maolin Dist.",
+        "is_island": false
       },
       {
         "zip": "852",
         "name": "茄萣區",
-        "name_en": "Qieding Dist."
+        "name_en": "Qieding Dist.",
+        "is_island": false
       }
     ]
   },
@@ -1593,32 +1890,38 @@
       {
         "zip": "880",
         "name": "馬公市",
-        "name_en": "Magong City"
+        "name_en": "Magong City",
+        "is_island": true
       },
       {
         "zip": "881",
         "name": "西嶼鄉",
-        "name_en": "Xiyu Township"
+        "name_en": "Xiyu Township",
+        "is_island": true
       },
       {
         "zip": "882",
         "name": "望安鄉",
-        "name_en": "Wang’an Township"
+        "name_en": "Wang’an Township",
+        "is_island": true
       },
       {
         "zip": "883",
         "name": "七美鄉",
-        "name_en": "Qimei Township"
+        "name_en": "Qimei Township",
+        "is_island": true
       },
       {
         "zip": "884",
         "name": "白沙鄉",
-        "name_en": "Baisha Township"
+        "name_en": "Baisha Township",
+        "is_island": true
       },
       {
         "zip": "885",
         "name": "湖西鄉",
-        "name_en": "Huxi Township"
+        "name_en": "Huxi Township",
+        "is_island": true
       }
     ]
   },
@@ -1629,32 +1932,38 @@
       {
         "zip": "890",
         "name": "金沙鎮",
-        "name_en": "Jinsha Township"
+        "name_en": "Jinsha Township",
+        "is_island": true
       },
       {
         "zip": "891",
         "name": "金湖鎮",
-        "name_en": "Jinhu Township"
+        "name_en": "Jinhu Township",
+        "is_island": true
       },
       {
         "zip": "892",
         "name": "金寧鄉",
-        "name_en": "Jinning Township"
+        "name_en": "Jinning Township",
+        "is_island": true
       },
       {
         "zip": "893",
         "name": "金城鎮",
-        "name_en": "Jincheng Township"
+        "name_en": "Jincheng Township",
+        "is_island": true
       },
       {
         "zip": "894",
         "name": "烈嶼鄉",
-        "name_en": "Lieyu Township"
+        "name_en": "Lieyu Township",
+        "is_island": true
       },
       {
         "zip": "896",
         "name": "烏坵鄉",
-        "name_en": "Wuqiu Township"
+        "name_en": "Wuqiu Township",
+        "is_island": true
       }
     ]
   },
@@ -1665,167 +1974,200 @@
       {
         "zip": "900",
         "name": "屏東市",
-        "name_en": "Pingtung City"
+        "name_en": "Pingtung City",
+        "is_island": false
       },
       {
         "zip": "901",
         "name": "三地門鄉",
-        "name_en": "Sandimen Township"
+        "name_en": "Sandimen Township",
+        "is_island": false
       },
       {
         "zip": "902",
         "name": "霧臺鄉",
-        "name_en": "Wutai Township"
+        "name_en": "Wutai Township",
+        "is_island": false
       },
       {
         "zip": "903",
         "name": "瑪家鄉",
-        "name_en": "Majia Township"
+        "name_en": "Majia Township",
+        "is_island": false
       },
       {
         "zip": "904",
         "name": "九如鄉",
-        "name_en": "Jiuru Township"
+        "name_en": "Jiuru Township",
+        "is_island": false
       },
       {
         "zip": "905",
         "name": "里港鄉",
-        "name_en": "Ligang Township"
+        "name_en": "Ligang Township",
+        "is_island": false
       },
       {
         "zip": "906",
         "name": "高樹鄉",
-        "name_en": "Gaoshu Township"
+        "name_en": "Gaoshu Township",
+        "is_island": false
       },
       {
         "zip": "907",
         "name": "鹽埔鄉",
-        "name_en": "Yanpu Township"
+        "name_en": "Yanpu Township",
+        "is_island": false
       },
       {
         "zip": "908",
         "name": "長治鄉",
-        "name_en": "Changzhi Township"
+        "name_en": "Changzhi Township",
+        "is_island": false
       },
       {
         "zip": "909",
         "name": "麟洛鄉",
-        "name_en": "Linluo Township"
+        "name_en": "Linluo Township",
+        "is_island": false
       },
       {
         "zip": "911",
         "name": "竹田鄉",
-        "name_en": "Zhutian Township"
+        "name_en": "Zhutian Township",
+        "is_island": false
       },
       {
         "zip": "912",
         "name": "內埔鄉",
-        "name_en": "Neipu Township"
+        "name_en": "Neipu Township",
+        "is_island": false
       },
       {
         "zip": "913",
         "name": "萬丹鄉",
-        "name_en": "Wandan Township"
+        "name_en": "Wandan Township",
+        "is_island": false
       },
       {
         "zip": "920",
         "name": "潮州鎮",
-        "name_en": "Chaozhou Township"
+        "name_en": "Chaozhou Township",
+        "is_island": false
       },
       {
         "zip": "921",
         "name": "泰武鄉",
-        "name_en": "Taiwu Township"
+        "name_en": "Taiwu Township",
+        "is_island": false
       },
       {
         "zip": "922",
         "name": "來義鄉",
-        "name_en": "Laiyi Township"
+        "name_en": "Laiyi Township",
+        "is_island": false
       },
       {
         "zip": "923",
         "name": "萬巒鄉",
-        "name_en": "Wanluan Township"
+        "name_en": "Wanluan Township",
+        "is_island": false
       },
       {
         "zip": "924",
         "name": "崁頂鄉",
-        "name_en": "Kanding Township"
+        "name_en": "Kanding Township",
+        "is_island": false
       },
       {
         "zip": "925",
         "name": "新埤鄉",
-        "name_en": "Xinpi Township"
+        "name_en": "Xinpi Township",
+        "is_island": false
       },
       {
         "zip": "926",
         "name": "南州鄉",
-        "name_en": "Nanzhou Township"
+        "name_en": "Nanzhou Township",
+        "is_island": false
       },
       {
         "zip": "927",
         "name": "林邊鄉",
-        "name_en": "Linbian Township"
+        "name_en": "Linbian Township",
+        "is_island": false
       },
       {
         "zip": "928",
         "name": "東港鎮",
-        "name_en": "Donggang Township"
+        "name_en": "Donggang Township",
+        "is_island": false
       },
       {
         "zip": "929",
         "name": "琉球鄉",
-        "name_en": "Liuqiu Township"
+        "name_en": "Liuqiu Township",
+        "is_island": true
       },
       {
         "zip": "931",
         "name": "佳冬鄉",
-        "name_en": "Jiadong Township"
+        "name_en": "Jiadong Township",
+        "is_island": false
       },
       {
         "zip": "932",
         "name": "新園鄉",
-        "name_en": "Xinyuan Township"
+        "name_en": "Xinyuan Township",
+        "is_island": false
       },
       {
         "zip": "940",
         "name": "枋寮鄉",
-        "name_en": "Fangliao Township"
+        "name_en": "Fangliao Township",
+        "is_island": false
       },
       {
         "zip": "941",
         "name": "枋山鄉",
-        "name_en": "Fangshan Township"
+        "name_en": "Fangshan Township",
+        "is_island": false
       },
       {
         "zip": "942",
         "name": "春日鄉",
-        "name_en": "Chunri Township"
+        "name_en": "Chunri Township",
+        "is_island": false
       },
       {
         "zip": "943",
         "name": "獅子鄉",
-        "name_en": "Shizi Township"
+        "name_en": "Shizi Township",
+        "is_island": false
       },
       {
         "zip": "944",
         "name": "車城鄉",
-        "name_en": "Checheng Township"
+        "name_en": "Checheng Township",
+        "is_island": false
       },
       {
         "zip": "945",
         "name": "牡丹鄉",
-        "name_en": "Mudan Township"
+        "name_en": "Mudan Township",
+        "is_island": false
       },
       {
         "zip": "946",
         "name": "恆春鎮",
-        "name_en": "Hengchun Township"
+        "name_en": "Hengchun Township",
+        "is_island": false
       },
       {
         "zip": "947",
         "name": "滿州鄉",
-        "name_en": "Manzhou Township"
+        "name_en": "Manzhou Township",
+        "is_island": false
       }
     ]
   },
@@ -1836,82 +2178,98 @@
       {
         "zip": "950",
         "name": "臺東市",
-        "name_en": "Taitung City"
+        "name_en": "Taitung City",
+        "is_island": false
       },
       {
         "zip": "951",
         "name": "綠島鄉",
-        "name_en": "Ludao Township"
+        "name_en": "Ludao Township",
+        "is_island": true
       },
       {
         "zip": "952",
         "name": "蘭嶼鄉",
-        "name_en": "Lanyu Township"
+        "name_en": "Lanyu Township",
+        "is_island": true
       },
       {
         "zip": "953",
         "name": "延平鄉",
-        "name_en": "Yanping Township"
+        "name_en": "Yanping Township",
+        "is_island": false
       },
       {
         "zip": "954",
         "name": "卑南鄉",
-        "name_en": "Beinan Township"
+        "name_en": "Beinan Township",
+        "is_island": false
       },
       {
         "zip": "955",
         "name": "鹿野鄉",
-        "name_en": "Luye Township"
+        "name_en": "Luye Township",
+        "is_island": false
       },
       {
         "zip": "956",
         "name": "關山鎮",
-        "name_en": "Guanshan Township"
+        "name_en": "Guanshan Township",
+        "is_island": false
       },
       {
         "zip": "957",
         "name": "海端鄉",
-        "name_en": "Haiduan Township"
+        "name_en": "Haiduan Township",
+        "is_island": false
       },
       {
         "zip": "958",
         "name": "池上鄉",
-        "name_en": "Chishang Township"
+        "name_en": "Chishang Township",
+        "is_island": false
       },
       {
         "zip": "959",
         "name": "東河鄉",
-        "name_en": "Donghe Township"
+        "name_en": "Donghe Township",
+        "is_island": false
       },
       {
         "zip": "961",
         "name": "成功鎮",
-        "name_en": "Chenggong Township"
+        "name_en": "Chenggong Township",
+        "is_island": false
       },
       {
         "zip": "962",
         "name": "長濱鄉",
-        "name_en": "Changbin Township"
+        "name_en": "Changbin Township",
+        "is_island": false
       },
       {
         "zip": "963",
         "name": "太麻里鄉",
-        "name_en": "Taimali Township"
+        "name_en": "Taimali Township",
+        "is_island": false
       },
       {
         "zip": "964",
         "name": "金峰鄉",
-        "name_en": "Jinfeng Township"
+        "name_en": "Jinfeng Township",
+        "is_island": false
       },
       {
         "zip": "965",
         "name": "大武鄉",
-        "name_en": "Dawu Township"
+        "name_en": "Dawu Township",
+        "is_island": false
       },
       {
         "zip": "966",
         "name": "達仁鄉",
-        "name_en": "Daren Township"
+        "name_en": "Daren Township",
+        "is_island": false
       }
     ]
   },
@@ -1922,67 +2280,80 @@
       {
         "zip": "970",
         "name": "花蓮市",
-        "name_en": "Hualien City"
+        "name_en": "Hualien City",
+        "is_island": false
       },
       {
         "zip": "971",
         "name": "新城鄉",
-        "name_en": "Xincheng Township"
+        "name_en": "Xincheng Township",
+        "is_island": false
       },
       {
         "zip": "972",
         "name": "秀林鄉",
-        "name_en": "Xiulin Township"
+        "name_en": "Xiulin Township",
+        "is_island": false
       },
       {
         "zip": "973",
         "name": "吉安鄉",
-        "name_en": "Ji’an Township"
+        "name_en": "Ji’an Township",
+        "is_island": false
       },
       {
         "zip": "974",
         "name": "壽豐鄉",
-        "name_en": "Shoufeng Township"
+        "name_en": "Shoufeng Township",
+        "is_island": false
       },
       {
         "zip": "975",
         "name": "鳳林鎮",
-        "name_en": "Fenglin Township"
+        "name_en": "Fenglin Township",
+        "is_island": false
       },
       {
         "zip": "976",
         "name": "光復鄉",
-        "name_en": "Guangfu Township"
+        "name_en": "Guangfu Township",
+        "is_island": false
       },
       {
         "zip": "977",
         "name": "豐濱鄉",
-        "name_en": "Fengbin Township"
+        "name_en": "Fengbin Township",
+        "is_island": false
       },
       {
         "zip": "978",
         "name": "瑞穗鄉",
-        "name_en": "Ruisui Township"
+        "name_en": "Ruisui Township",
+        "is_island": false
       },
       {
         "zip": "979",
         "name": "萬榮鄉",
-        "name_en": "Wanrong Township"
+        "name_en": "Wanrong Township",
+        "is_island": false
       },
       {
         "zip": "981",
         "name": "玉里鎮",
-        "name_en": "Yuli Township"
+        "name_en": "Yuli Township",
+        "is_island": false
       },
       {
         "zip": "982",
         "name": "卓溪鄉",
-        "name_en": "Zhuoxi Township"
+        "name_en": "Zhuoxi Township",
+        "is_island": false
       },
       {
         "zip": "983",
         "name": "富里鄉",
-        "name_en": "Fuli Township"
+        "name_en": "Fuli Township",
+        "is_island": false
       }
     ]
   }
